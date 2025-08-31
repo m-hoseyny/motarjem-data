@@ -1,0 +1,2183 @@
+﻿1
+00:00:01,760 --> 00:00:03,159
+[Sheldon] <i>Previously on</i>
+The Big Bang Theory...
+
+2
+00:00:03,240 --> 00:00:05,197
+We just published a few months ago.
+
+3
+00:00:05,280 --> 00:00:07,396
+How did you have time
+to design an experiment?
+
+4
+00:00:07,480 --> 00:00:10,518
+This whole thing
+is actually a gigantic accident.
+
+5
+00:00:10,600 --> 00:00:13,240
+You weren't even
+thinking about super-asymmetry?
+
+6
+00:00:13,440 --> 00:00:14,475
+Thinking about it?
+
+7
+00:00:15,200 --> 00:00:16,634
+We don't even understand it.
+
+8
+00:00:16,720 --> 00:00:17,596
+[both laughing]
+
+9
+00:00:18,120 --> 00:00:19,349
+Can you believe this?
+
+10
+00:00:19,440 --> 00:00:21,875
+Doctors Pemberton and Campbell
+have been doing a press tour
+
+11
+00:00:22,000 --> 00:00:24,037
+trying to take credit
+for super-asymmetry.
+
+12
+00:00:24,120 --> 00:00:25,076
+So what?
+
+13
+00:00:25,200 --> 00:00:27,953
+I mean, no one's gonna give them credit
+for accidentally discovering something.
+
+14
+00:00:28,240 --> 00:00:30,436
+Yeah, who remembers
+the guy who was trying to find India
+
+15
+00:00:30,520 --> 00:00:32,158
+and discovered America instead?
+
+16
+00:00:32,240 --> 00:00:33,310
+- What was his name again?
+- [chuckles]
+
+17
+00:00:34,080 --> 00:00:35,991
+Now stop trying
+to steal our Nobel Prize.
+
+18
+00:00:36,080 --> 00:00:37,559
+You come up with your own idea.
+
+19
+00:00:37,680 --> 00:00:39,000
+Yeah, that's not gonna happen.
+
+20
+00:00:42,760 --> 00:00:43,909
+- [audience cheering on TV]
+<i>- Have a seat, thanks for being here.</i>
+
+21
+00:00:44,000 --> 00:00:45,957
+<i>I feel the same way about you.</i>
+
+22
+00:00:46,040 --> 00:00:47,314
+This is nice.
+
+23
+00:00:47,440 --> 00:00:50,159
+All my friends hanging out,
+watching <i>Ellen.</i>
+
+24
+00:00:50,240 --> 00:00:52,595
+It's like, what am I
+gonna do with my other two wishes?
+
+25
+00:00:54,160 --> 00:00:55,230
+It's not nice.
+
+26
+00:00:55,320 --> 00:00:58,438
+She's having on the scientists
+who are trying to steal our Nobel Prize.
+
+27
+00:00:58,720 --> 00:00:59,915
+Although I will enjoy watching her
+
+28
+00:01:00,000 --> 00:01:01,593
+expose Pemberton and Campbell
+
+29
+00:01:01,680 --> 00:01:04,069
+for the coattail-riding frauds
+that they are.
+
+30
+00:01:04,160 --> 00:01:06,390
+That is Ellen's brand.
+Gotcha journalism.
+
+31
+00:01:07,760 --> 00:01:10,354
+Yeah, you should've seen her
+take down John Krasinski last week.
+
+32
+00:01:10,440 --> 00:01:12,238
+Got him to admit he loved his wife.
+
+33
+00:01:12,320 --> 00:01:13,355
+It was brutal.
+
+34
+00:01:14,120 --> 00:01:15,315
+- [shushes]
+- [Ellen] <i>All right, our next guests</i>
+
+35
+00:01:15,400 --> 00:01:16,720
+<i>are a couple of physicists.</i>
+
+36
+00:01:16,800 --> 00:01:17,995
+<i>Don't turn the channel.</i>
+
+37
+00:01:18,080 --> 00:01:19,832
+<i>They've been doing
+some viral videos online</i>
+
+38
+00:01:19,920 --> 00:01:22,673
+<i>about what it's like
+to be in the running for a Nobel Prize.</i>
+
+39
+00:01:22,840 --> 00:01:24,672
+<i>Please welcome Doctors Greg Pemberton</i>
+
+40
+00:01:24,760 --> 00:01:26,637
+<i>and Kevin Campbell.</i>
+
+41
+00:01:26,720 --> 00:01:28,040
+[audience cheering on TV]
+
+42
+00:01:30,400 --> 00:01:32,471
+Why does she even
+want to have scientists on?
+
+43
+00:01:32,760 --> 00:01:34,080
+That's a silly question.
+
+44
+00:01:34,160 --> 00:01:35,275
+Who else will give her audience
+
+45
+00:01:35,360 --> 00:01:37,351
+causal explanations
+of natural phenomena?
+
+46
+00:01:37,600 --> 00:01:39,750
+I love you, honey, but think.
+
+47
+00:01:41,600 --> 00:01:45,036
+<i>So you guys have discovered something
+pretty amazing in the universe.</i>
+
+48
+00:01:45,120 --> 00:01:47,999
+<i>Obviously, I understand
+high-level physics</i>
+
+49
+00:01:48,080 --> 00:01:49,036
+<i>because I'm a comedian, but...</i>
+
+50
+00:01:49,120 --> 00:01:50,030
+[audience laughing on TV]
+
+51
+00:01:50,800 --> 00:01:52,632
+<i>Could you explain it to the audience?</i>
+
+52
+00:01:53,120 --> 00:01:54,030
+<i>Well, I don't know,</i>
+
+53
+00:01:54,120 --> 00:01:56,236
+<i>I'm not sure we're even
+smart enough to understand it.</i>
+
+54
+00:01:56,320 --> 00:01:57,310
+[all laughing]
+
+55
+00:01:58,320 --> 00:02:00,152
+Look, look, the audience
+is laughing at them.
+
+56
+00:02:00,240 --> 00:02:01,196
+It's starting.
+
+57
+00:02:01,280 --> 00:02:04,193
+I hate to say it, Sheldon,
+but I think the audience likes them.
+
+58
+00:02:04,800 --> 00:02:06,837
+Well, that will all change
+when Ellen asks them
+
+59
+00:02:06,920 --> 00:02:08,593
+how super-asymmetry explains
+
+60
+00:02:08,680 --> 00:02:11,035
+the cosmological excess of matter
+over anti-matter
+
+61
+00:02:11,120 --> 00:02:13,794
+and they panic like Leonard
+trying to do a pull-up.
+
+62
+00:02:15,080 --> 00:02:16,309
+Hey, what'd I do?
+
+63
+00:02:16,400 --> 00:02:17,515
+[laughs] Not a pull-up.
+
+64
+00:02:18,920 --> 00:02:20,638
+<i>People have been loving your videos.</i>
+
+65
+00:02:20,720 --> 00:02:22,791
+<i>Especially the...
+The songs that you've been posting.</i>
+
+66
+00:02:22,880 --> 00:02:23,711
+[both] <i>Thank you.</i>
+
+67
+00:02:23,800 --> 00:02:26,314
+<i>This may be pushing it,
+but I have to ask.</i>
+
+68
+00:02:26,400 --> 00:02:27,754
+<i>Would you mind singing</i>
+
+69
+00:02:27,840 --> 00:02:29,274
+<i>one of those for us right now?</i>
+
+70
+00:02:29,440 --> 00:02:30,794
+<i>- Oh, why not?
+- All right.</i>
+
+71
+00:02:31,480 --> 00:02:34,199
+Come on, Ellen, they're right there.
+Go for the jugular.
+
+72
+00:02:35,360 --> 00:02:38,159
+[both singing]
+<i>Let's get physicist, physicist</i>
+
+73
+00:02:38,400 --> 00:02:40,994
+<i>I wanna get physicist</i>
+
+74
+00:02:41,680 --> 00:02:43,717
+<i>Let's get into physicist</i>
+
+75
+00:02:43,800 --> 00:02:46,269
+<i>- Let me hear your boson talk
+- Boson talk</i>
+
+76
+00:02:46,360 --> 00:02:47,316
+<i>Come on, Ellen.</i>
+
+77
+00:02:47,400 --> 00:02:49,755
+<i>Let me hear your boson talk...</i>
+
+78
+00:02:50,480 --> 00:02:53,871
+<i>Our whole universe
+was in a hot dense state</i>
+
+79
+00:02:53,960 --> 00:02:57,112
+<i>Then nearly fourteen billion years ago
+expansion started...</i>
+
+80
+00:02:57,200 --> 00:02:58,031
+<i>Wait!</i>
+
+81
+00:02:58,120 --> 00:02:59,030
+<i>The earth began to cool</i>
+
+82
+00:02:59,120 --> 00:03:00,554
+<i>The autotrophs began to drool</i>
+
+83
+00:03:00,640 --> 00:03:02,153
+<i>Neanderthals developed tools</i>
+
+84
+00:03:02,240 --> 00:03:04,038
+<i>We built a wall
+We built the pyramids</i>
+
+85
+00:03:04,160 --> 00:03:06,879
+<i>Math, science, history
+Unraveling the mystery</i>
+
+86
+00:03:06,960 --> 00:03:08,837
+<i>It all started with the Big Bang!</i>
+
+87
+00:03:08,920 --> 00:03:10,354
+<i>Bang!</i>
+
+88
+00:03:17,960 --> 00:03:19,155
+Dr. Pemberton.
+
+89
+00:03:19,480 --> 00:03:20,515
+Dr. Campbell.
+
+90
+00:03:20,840 --> 00:03:22,319
+Doctors Pemberton and Campbell.
+
+91
+00:03:24,600 --> 00:03:25,431
+Morning, buddy.
+
+92
+00:03:25,520 --> 00:03:26,874
+I am not your buddy.
+
+93
+00:03:26,960 --> 00:03:28,997
+- What's wrong?
+- I'll tell you what's wrong.
+
+94
+00:03:29,080 --> 00:03:30,718
+You went on TV and were charming.
+
+95
+00:03:31,840 --> 00:03:33,956
+Thanks, man. That's what my mom said.
+
+96
+00:03:34,920 --> 00:03:36,991
+Why don't you come in
+and have some parfait?
+
+97
+00:03:37,080 --> 00:03:38,514
+Yeah, we ordered it from room service,
+
+98
+00:03:38,600 --> 00:03:39,920
+it cost, like, 12 bucks.
+
+99
+00:03:40,000 --> 00:03:41,911
+It's just yogurt in a glass.
+
+100
+00:03:43,320 --> 00:03:44,754
+I don't want your yogurt.
+
+101
+00:03:44,840 --> 00:03:45,750
+Then what do you want?
+
+102
+00:03:46,040 --> 00:03:47,439
+I want you to hold a press conference
+
+103
+00:03:47,520 --> 00:03:50,160
+where you admit that you
+blindly stumbled into super-asymmetry
+
+104
+00:03:50,240 --> 00:03:51,833
+and it was really our discovery.
+
+105
+00:03:52,240 --> 00:03:53,150
+Oh.
+
+106
+00:03:53,520 --> 00:03:54,510
+No, thanks.
+
+107
+00:03:56,080 --> 00:03:58,310
+You know, just because
+we proved something by accident
+
+108
+00:03:58,400 --> 00:03:59,629
+doesn't mean we didn't prove it.
+
+109
+00:03:59,880 --> 00:04:03,032
+Yeah, I wasn't trying to prove
+that my wife was cheating on me
+
+110
+00:04:03,120 --> 00:04:04,633
+when I came home early one Friday,
+
+111
+00:04:04,960 --> 00:04:06,439
+but I'm still sleeping on his couch.
+
+112
+00:04:07,600 --> 00:04:09,273
+I told you, you can do better than her.
+
+113
+00:04:09,560 --> 00:04:11,278
+Thanks, it just hurts.
+
+114
+00:04:11,360 --> 00:04:13,192
+And when you win that Nobel Prize,
+
+115
+00:04:13,280 --> 00:04:14,600
+she's gonna realize that she was wrong.
+
+116
+00:04:14,680 --> 00:04:15,875
+You are not a fraud.
+
+117
+00:04:15,960 --> 00:04:17,359
+She is not wrong!
+
+118
+00:04:19,000 --> 00:04:21,594
+Wow, I can't believe
+you're siding with Linda.
+
+119
+00:04:22,400 --> 00:04:23,515
+Shame on you.
+
+120
+00:04:27,960 --> 00:04:29,917
+Look at this. They posted another video.
+
+121
+00:04:30,040 --> 00:04:31,235
+It's not even about science.
+
+122
+00:04:31,320 --> 00:04:32,833
+They're on a celebrity bus tour.
+
+123
+00:04:32,960 --> 00:04:34,075
+Those are fun.
+
+124
+00:04:34,160 --> 00:04:37,118
+I went on one and saw Tom Hanks
+talking to his gardener.
+
+125
+00:04:37,320 --> 00:04:40,039
+He's even nice when
+you plant the wrong color azaleas.
+
+126
+00:04:41,480 --> 00:04:43,790
+Those guys are good
+at self-promoting, so what?
+
+127
+00:04:43,880 --> 00:04:45,757
+No one ever won a Nobel for being nice.
+
+128
+00:04:46,280 --> 00:04:47,315
+Yeah, but if they did,
+
+129
+00:04:47,400 --> 00:04:48,390
+do you know who would win one?
+
+130
+00:04:48,480 --> 00:04:49,879
+Are you gonna say Tom Hanks?
+
+131
+00:04:50,800 --> 00:04:53,235
+He picked up a shovel
+and helped the guy replant.
+
+132
+00:04:55,360 --> 00:04:57,397
+Dr. Cooper, there you are.
+
+133
+00:04:57,480 --> 00:04:58,800
+I just want to tell you not to worry
+
+134
+00:04:58,880 --> 00:05:01,110
+about this Pemberton
+and Campbell publicity blitz.
+
+135
+00:05:01,200 --> 00:05:02,349
+Are you worried?
+
+136
+00:05:02,440 --> 00:05:03,760
+Not at all.
+
+137
+00:05:03,840 --> 00:05:04,875
+Not even a little bit.
+
+138
+00:05:04,960 --> 00:05:05,791
+[laughs nervously]
+
+139
+00:05:06,720 --> 00:05:11,112
+Look, it doesn't matter
+if they have popular support.
+
+140
+00:05:11,200 --> 00:05:13,271
+We're gonna get
+the scientific community behind us.
+
+141
+00:05:13,360 --> 00:05:15,556
+He's right, the Nobel Prize
+is about the work.
+
+142
+00:05:15,640 --> 00:05:16,755
+And as your fellow scientists,
+
+143
+00:05:16,840 --> 00:05:18,194
+we support you and Amy.
+
+144
+00:05:18,280 --> 00:05:19,839
+That's great, Scooby Gang.
+
+145
+00:05:21,120 --> 00:05:23,316
+Now, the university is gonna host
+
+146
+00:05:23,400 --> 00:05:25,152
+a reception for you and Dr. Fowler
+
+147
+00:05:25,240 --> 00:05:28,471
+where we invite as many
+academic luminaries as we can,
+
+148
+00:05:28,560 --> 00:05:29,994
+give them a chance to meet you,
+
+149
+00:05:30,080 --> 00:05:31,115
+hear about your work.
+
+150
+00:05:31,200 --> 00:05:32,315
+That's a great idea.
+
+151
+00:05:32,400 --> 00:05:35,233
+Yeah. Who needs to be likable
+when you have Nobel Laureates
+
+152
+00:05:35,320 --> 00:05:36,469
+campaigning for you?
+
+153
+00:05:36,560 --> 00:05:39,029
+Now, wait a minute.
+Do you not think we're likable?
+
+154
+00:05:40,200 --> 00:05:41,634
+That's what's great about you,
+
+155
+00:05:41,720 --> 00:05:44,189
+you never stop
+asking the tough questions.
+
+156
+00:05:53,080 --> 00:05:54,798
+Hey. Kids asleep?
+
+157
+00:05:54,880 --> 00:05:57,030
+Nope. I've been trying
+to get them down for hours.
+
+158
+00:05:57,120 --> 00:05:59,031
+Apparently, Halley's
+afraid of the dark now
+
+159
+00:05:59,120 --> 00:06:00,190
+and I can't turn on the night-light
+
+160
+00:06:00,280 --> 00:06:01,475
+'cause it makes Michael cry.
+
+161
+00:06:01,560 --> 00:06:03,039
+Why doesn't he like the night-light?
+
+162
+00:06:03,120 --> 00:06:04,793
+Jot that down and we can ask him
+
+163
+00:06:04,880 --> 00:06:06,109
+as soon as he learns to speak.
+
+164
+00:06:08,320 --> 00:06:10,880
+We can also find out
+what's so damn funny about birds.
+
+165
+00:06:12,840 --> 00:06:13,955
+[Halley crying]
+
+166
+00:06:14,400 --> 00:06:15,629
+I'll go talk to her.
+
+167
+00:06:16,200 --> 00:06:18,874
+I don't know why she's
+suddenly so afraid of everything.
+
+168
+00:06:19,520 --> 00:06:21,830
+Honey, remember, she's my child, too.
+
+169
+00:06:26,920 --> 00:06:28,433
+[Howard on baby monitor] <i>Hey, sweetie,</i>
+
+170
+00:06:28,520 --> 00:06:30,352
+<i>I heard you were afraid of the dark.</i>
+
+171
+00:06:30,600 --> 00:06:33,638
+<i>I know someone else
+who was afraid of the dark once.</i>
+
+172
+00:06:34,120 --> 00:06:36,396
+<i>Your daddy, when he was in space.</i>
+
+173
+00:06:36,600 --> 00:06:37,431
+[Howard chuckles]
+
+174
+00:06:37,600 --> 00:06:39,910
+<i>And just like you,
+I was wearing a full diaper.</i>
+
+175
+00:06:44,160 --> 00:06:45,230
+Hey, good news.
+
+176
+00:06:45,320 --> 00:06:47,914
+They're inviting several
+Nobel Laureates to our reception.
+
+177
+00:06:48,000 --> 00:06:49,479
+Oh, great, like who?
+
+178
+00:06:49,560 --> 00:06:51,915
+Uh... Makoto Kobayashi.
+
+179
+00:06:52,240 --> 00:06:53,435
+Ooh.
+
+180
+00:06:55,120 --> 00:06:55,951
+What?
+
+181
+00:06:56,040 --> 00:06:57,872
+Well, I may have been
+less than kind to him
+
+182
+00:06:57,960 --> 00:06:59,598
+about his Nobel Prize win.
+
+183
+00:07:00,720 --> 00:07:01,755
+Why?
+
+184
+00:07:01,840 --> 00:07:03,956
+I was jealous, angry and new to Twitter.
+
+185
+00:07:04,040 --> 00:07:05,155
+It was a dangerous combination.
+
+186
+00:07:06,440 --> 00:07:08,875
+Okay, so scratch Kobayashi.
+
+187
+00:07:08,960 --> 00:07:10,598
+Uh, George Smoot's on here.
+
+188
+00:07:10,760 --> 00:07:11,909
+[inhales sharply] Ugh...
+
+189
+00:07:13,440 --> 00:07:15,317
+We have a history.
+
+190
+00:07:16,760 --> 00:07:17,955
+Saul Perlmutter?
+
+191
+00:07:18,080 --> 00:07:18,911
+Oh!
+
+192
+00:07:21,080 --> 00:07:22,400
+What about Kip Thorne?
+
+193
+00:07:22,560 --> 00:07:24,278
+That was a misunderstanding.
+
+194
+00:07:24,360 --> 00:07:25,998
+I didn't know he was right behind me.
+
+195
+00:07:28,400 --> 00:07:31,279
+So you've alienated
+everyone we need to help us?
+
+196
+00:07:31,360 --> 00:07:33,476
+Well, Amy, if I had known
+that someday we'd need them,
+
+197
+00:07:33,560 --> 00:07:35,437
+I would never have insulted them.
+
+198
+00:07:36,720 --> 00:07:38,552
+- Well, that doesn't make it better.
+- Oh.
+
+199
+00:07:39,120 --> 00:07:40,519
+Well, it's also not true.
+
+200
+00:07:47,200 --> 00:07:48,554
+[door closes]
+
+201
+00:07:51,160 --> 00:07:52,719
+- Hey.
+- Hey.
+
+202
+00:07:53,720 --> 00:07:55,358
+Oh. That's cute.
+
+203
+00:07:55,840 --> 00:07:57,478
+Did Halley draw that at preschool?
+
+204
+00:08:00,400 --> 00:08:01,435
+I drew it.
+
+205
+00:08:01,520 --> 00:08:02,476
+Well, good night.
+
+206
+00:08:04,960 --> 00:08:06,633
+It's supposed to be an astronaut.
+
+207
+00:08:07,640 --> 00:08:10,359
+And I'm supposed to be
+living on my own at this age,
+
+208
+00:08:10,440 --> 00:08:12,636
+but here we are.
+
+209
+00:08:14,440 --> 00:08:17,114
+Halley was scared
+and Howard told her the sweetest story
+
+210
+00:08:17,200 --> 00:08:18,349
+about when he was in space
+
+211
+00:08:18,440 --> 00:08:21,398
+and I thought I could turn it
+into a book for her and Michael.
+
+212
+00:08:21,520 --> 00:08:23,875
+Oh. Well, I mean, I am an artist.
+
+213
+00:08:23,960 --> 00:08:26,110
+If you want, I could do the drawings.
+
+214
+00:08:26,200 --> 00:08:28,760
+- Really? That'd be amazing.
+- Yeah, it'd be fun.
+
+215
+00:08:29,520 --> 00:08:32,319
+And a nice change of pace
+from what I usually draw.
+
+216
+00:08:32,400 --> 00:08:33,799
+What do you usually draw?
+
+217
+00:08:33,880 --> 00:08:34,995
+Well, good night.
+
+218
+00:08:39,280 --> 00:08:40,236
+[watch chimes]
+
+219
+00:08:40,720 --> 00:08:41,755
+Someone texting you?
+
+220
+00:08:41,840 --> 00:08:44,354
+No, I just met
+my exercise goal for the day.
+
+221
+00:08:48,840 --> 00:08:50,160
+By doing the dishes?
+
+222
+00:08:50,400 --> 00:08:52,516
+Hey, you have your goals, I have mine.
+
+223
+00:08:55,000 --> 00:08:56,957
+- Hello.
+- What are you two doing?
+
+224
+00:08:57,040 --> 00:08:58,519
+Just finishing a workout.
+
+225
+00:09:00,200 --> 00:09:01,031
+What's up?
+
+226
+00:09:01,120 --> 00:09:02,519
+Do you have any cookie dough?
+
+227
+00:09:02,600 --> 00:09:03,396
+Uh...
+
+228
+00:09:03,520 --> 00:09:05,477
+I think so. Let me see.
+
+229
+00:09:05,920 --> 00:09:10,198
+Yeah, we've got
+chocolate chip and oatmeal raisin.
+
+230
+00:09:10,320 --> 00:09:11,799
+Oatmeal raisin?
+
+231
+00:09:11,880 --> 00:09:13,917
+I know at least
+two things wrong with that cookie.
+
+232
+00:09:15,240 --> 00:09:16,833
+It's for the Nobel Laureates.
+
+233
+00:09:16,920 --> 00:09:19,833
+We need them on our side,
+but unfortunately, Sheldon...
+
+234
+00:09:19,920 --> 00:09:22,275
+No. "Unfortunately, Sheldon..."
+that's all you got to say.
+
+235
+00:09:23,880 --> 00:09:25,996
+Well, that's...
+So you need these people's support
+
+236
+00:09:26,080 --> 00:09:27,593
+and you're sending them baked goods?
+
+237
+00:09:27,680 --> 00:09:28,750
+Yeah, they're pretty smart.
+
+238
+00:09:28,880 --> 00:09:30,678
+Don't you think they're
+gonna realize it's just a bribe?
+
+239
+00:09:30,760 --> 00:09:32,671
+No, you'd think,
+but sometimes brilliant people
+
+240
+00:09:32,800 --> 00:09:35,155
+can be painfully oblivious
+to social cues.
+
+241
+00:09:39,280 --> 00:09:40,998
+Thank you for
+pointing that out, Sheldon.
+
+242
+00:09:42,920 --> 00:09:43,955
+Anytime.
+
+243
+00:09:49,720 --> 00:09:51,996
+"Sheldon Cooper"? Hmm.
+
+244
+00:09:56,880 --> 00:09:58,359
+"Sheldon Cooper"?
+
+245
+00:09:58,440 --> 00:09:59,714
+[scoffs] Pass.
+
+246
+00:10:01,680 --> 00:10:04,115
+"Sheldon Cooper." Aww.
+
+247
+00:10:05,920 --> 00:10:08,560
+Ugh... Oatmeal raisin? Ugh!
+
+248
+00:10:11,080 --> 00:10:12,036
+[cell phone chimes]
+
+249
+00:10:13,040 --> 00:10:15,509
+Oh. It's from Saul Perlmutter.
+
+250
+00:10:15,600 --> 00:10:17,273
+[gasps] He sent me a picture.
+
+251
+00:10:17,360 --> 00:10:18,395
+Ooh, let me see.
+
+252
+00:10:18,560 --> 00:10:22,030
+Oh, he arranged the cookies
+to spell out "thank you."
+
+253
+00:10:24,160 --> 00:10:25,833
+Sheldon, that word isn't "thank."
+
+254
+00:10:34,560 --> 00:10:37,439
+- [video game playing]
+- Hi. I got you a surprise.
+
+255
+00:10:37,760 --> 00:10:38,830
+What? Oh!
+
+256
+00:10:38,920 --> 00:10:40,638
+[chuckles] What's the occasion?
+
+257
+00:10:40,720 --> 00:10:42,950
+I heard you tell Halley
+that story the other night,
+
+258
+00:10:43,040 --> 00:10:44,633
+and I thought it was so sweet
+
+259
+00:10:44,720 --> 00:10:47,030
+that Stuart and I turned it into a book.
+
+260
+00:10:48,280 --> 00:10:50,556
+<i>"The Frightened Little Astronaut"?</i>
+
+261
+00:10:53,240 --> 00:10:55,436
+That looks just like you.
+
+262
+00:10:56,480 --> 00:10:58,312
+Look how tiny and scared you look.
+
+263
+00:11:00,080 --> 00:11:01,400
+And the best part is,
+
+264
+00:11:01,480 --> 00:11:03,391
+Stuart showed it
+to a publisher friend of his,
+
+265
+00:11:03,480 --> 00:11:04,834
+and they're interested in it.
+
+266
+00:11:05,080 --> 00:11:06,593
+That is so cool.
+
+267
+00:11:06,680 --> 00:11:07,670
+Absolutely not.
+
+268
+00:11:09,240 --> 00:11:10,116
+Why?
+
+269
+00:11:10,200 --> 00:11:12,555
+Because I don't want
+the whole world to know
+
+270
+00:11:12,640 --> 00:11:14,631
+I was the frightened little astronaut!
+
+271
+00:11:17,320 --> 00:11:18,355
+[door closes]
+
+272
+00:11:18,440 --> 00:11:19,589
+Maybe you should've called it
+
+273
+00:11:19,680 --> 00:11:21,034
+<i>The Bitchy Little Astronaut.</i>
+
+274
+00:11:26,400 --> 00:11:27,913
+You want to tell me what's going on?
+
+275
+00:11:28,760 --> 00:11:30,512
+Is my distress that obvious?
+
+276
+00:11:30,840 --> 00:11:32,478
+Sheldon, please don't
+take this the wrong way,
+
+277
+00:11:32,560 --> 00:11:34,119
+but when you're quiet even for a second,
+
+278
+00:11:34,200 --> 00:11:35,349
+something's wrong.
+
+279
+00:11:36,880 --> 00:11:38,279
+Well, it's true.
+
+280
+00:11:38,680 --> 00:11:40,956
+The fact is, I feel really bad for Amy.
+
+281
+00:11:41,040 --> 00:11:42,394
+Well, we all do.
+
+282
+00:11:42,480 --> 00:11:43,879
+But just for fun, why do you?
+
+283
+00:11:46,160 --> 00:11:47,798
+Well, she didn't do anything wrong,
+
+284
+00:11:47,880 --> 00:11:49,791
+but she's paying for my mistakes.
+
+285
+00:11:50,280 --> 00:11:52,157
+- Wow.
+- What?
+
+286
+00:11:52,840 --> 00:11:55,229
+No... I'm just honestly impressed.
+
+287
+00:11:55,360 --> 00:11:57,715
+When did you start caring
+about other people's feelings?
+
+288
+00:11:58,600 --> 00:12:00,511
+Well, I laughed when
+Amy got a shock from
+
+289
+00:12:00,600 --> 00:12:01,999
+the broken Christmas tree lights,
+
+290
+00:12:02,080 --> 00:12:03,115
+so it was after that.
+
+291
+00:12:06,280 --> 00:12:09,033
+So none of them
+are coming to the reception?
+
+292
+00:12:09,120 --> 00:12:10,349
+I don't think so.
+
+293
+00:12:10,640 --> 00:12:12,950
+Okay, what did he say
+that was so insulting?
+
+294
+00:12:13,280 --> 00:12:15,874
+[sighs] Well, he may have
+suggested there was
+
+295
+00:12:15,960 --> 00:12:19,635
+an inelegance to the quadrupole
+normalization of Smoot's data.
+
+296
+00:12:20,520 --> 00:12:21,794
+Damn.
+
+297
+00:12:25,240 --> 00:12:27,595
+See, sometimes I wish
+I could invent a time machine,
+
+298
+00:12:27,680 --> 00:12:29,717
+so I could go back and prevent myself
+
+299
+00:12:29,800 --> 00:12:31,029
+from acting so rashly.
+
+300
+00:12:31,240 --> 00:12:34,119
+Or moving forward,
+you could think before you speak.
+
+301
+00:12:35,600 --> 00:12:36,874
+I suppose so.
+
+302
+00:12:36,960 --> 00:12:39,474
+But the time machine thing
+is probably more likely.
+
+303
+00:12:41,960 --> 00:12:43,871
+My problem is that I don't always know
+
+304
+00:12:43,960 --> 00:12:45,394
+when I've gone too far.
+
+305
+00:12:45,480 --> 00:12:48,279
+Well, if you like,
+I could try to help you out.
+
+306
+00:12:48,360 --> 00:12:49,919
+You know, and maybe let you know
+
+307
+00:12:50,000 --> 00:12:51,434
+if you're crossing a line.
+
+308
+00:12:52,240 --> 00:12:53,719
+Oh, you mean, like, with a code word?
+
+309
+00:12:53,800 --> 00:12:56,030
+Sure. How's "shut up"?
+
+310
+00:12:58,880 --> 00:13:00,473
+That's perfect.
+People say it to me all the time.
+
+311
+00:13:00,560 --> 00:13:01,516
+No one will suspect.
+
+312
+00:13:04,840 --> 00:13:06,513
+Hey, got a minute?
+
+313
+00:13:06,600 --> 00:13:08,113
+Sure. What's up?
+
+314
+00:13:08,200 --> 00:13:11,716
+Uh... Bernadette said
+you weren't crazy about the book.
+
+315
+00:13:11,800 --> 00:13:13,029
+No. It's great.
+
+316
+00:13:13,120 --> 00:13:14,554
+I just don't want anyone to ever see it
+
+317
+00:13:14,640 --> 00:13:15,835
+or read it or know it exists.
+
+318
+00:13:16,840 --> 00:13:19,514
+But this could be
+really good for me, you know?
+
+319
+00:13:19,600 --> 00:13:21,432
+Finally get my artwork published.
+
+320
+00:13:21,600 --> 00:13:24,353
+And come on,
+it's a, it's a cute story.
+
+321
+00:13:24,440 --> 00:13:25,669
+Easy for you to say.
+
+322
+00:13:25,760 --> 00:13:27,319
+No one's gonna think you're a coward.
+
+323
+00:13:28,560 --> 00:13:30,756
+Are you kidding?
+The other day in the comic book store,
+
+324
+00:13:30,840 --> 00:13:32,433
+a balloon popped and I threw up.
+
+325
+00:13:36,040 --> 00:13:38,509
+Can't you just take my name off it?
+
+326
+00:13:38,600 --> 00:13:41,752
+No, the only reason
+the publisher's interested
+
+327
+00:13:41,880 --> 00:13:43,473
+is 'cause a real astronaut wrote it.
+
+328
+00:13:44,000 --> 00:13:47,277
+Well, look, what if
+we made a few changes?
+
+329
+00:13:47,360 --> 00:13:48,873
+Sure, yes.
+
+330
+00:13:48,960 --> 00:13:51,679
+- What do you have in mind?
+- Well, nothing major.
+
+331
+00:13:51,760 --> 00:13:52,830
+But see here on the cover, where it says
+
+332
+00:13:52,920 --> 00:13:54,991
+"frightened little,"
+what if, I don't know,
+
+333
+00:13:55,080 --> 00:13:56,115
+it didn't say that?
+
+334
+00:13:58,720 --> 00:14:01,473
+So, it would just be <i>The Astronaut?</i>
+
+335
+00:14:01,800 --> 00:14:03,234
+Yeah, you're right.
+
+336
+00:14:03,360 --> 00:14:05,078
+That doesn't quite pop. What about
+
+337
+00:14:05,560 --> 00:14:07,358
+<i>The Brave Astronaut?</i>
+
+338
+00:14:07,440 --> 00:14:09,317
+See, that's got some zip to it!
+
+339
+00:14:11,760 --> 00:14:13,956
+- Okay.
+- And here on this page,
+
+340
+00:14:14,080 --> 00:14:15,115
+where I'm crying.
+
+341
+00:14:15,200 --> 00:14:16,520
+What if, instead, I'm...
+
+342
+00:14:16,880 --> 00:14:19,679
+punching a meteor
+into the sun with my bare fists?
+
+343
+00:14:21,640 --> 00:14:22,914
+So you have superpowers?
+
+344
+00:14:23,960 --> 00:14:25,280
+I like the way you're thinking.
+
+345
+00:14:29,720 --> 00:14:30,915
+Professor Thorne?
+
+346
+00:14:31,000 --> 00:14:32,229
+Dr. Hofstadter.
+
+347
+00:14:32,320 --> 00:14:34,038
+You know my wife, Penny.
+
+348
+00:14:34,120 --> 00:14:35,349
+- Sure. Hi.
+- [Penny] Hi.
+
+349
+00:14:35,600 --> 00:14:38,240
+We wanted
+to talk to you about Dr. Cooper.
+
+350
+00:14:38,320 --> 00:14:39,833
+- Now, before you say no...
+- No.
+
+351
+00:14:42,440 --> 00:14:44,875
+- Well, then, after you say no.
+- No.
+
+352
+00:14:46,400 --> 00:14:48,357
+Okay, look, Sheldon's a pain in the ass.
+
+353
+00:14:48,440 --> 00:14:50,033
+But Dr. Fowler's really nice.
+
+354
+00:14:50,120 --> 00:14:52,430
+So if you average them out, math...
+
+355
+00:14:53,960 --> 00:14:56,156
+...you got someone who's okay.
+
+356
+00:14:56,600 --> 00:14:59,797
+And more than the person,
+the Nobel is about the work.
+
+357
+00:14:59,880 --> 00:15:01,154
+You should understand that
+more than anyone.
+
+358
+00:15:01,240 --> 00:15:03,550
+Yes, because of your work
+on gravitational waves.
+
+359
+00:15:03,640 --> 00:15:04,755
+You know my work?
+
+360
+00:15:05,160 --> 00:15:07,276
+I do. But I'm really
+hogging this conversation.
+
+361
+00:15:07,360 --> 00:15:08,395
+Leonard? [clears throat]
+
+362
+00:15:08,720 --> 00:15:10,597
+Just give them a chance.
+
+363
+00:15:10,720 --> 00:15:13,234
+Science has
+a history of difficult people.
+
+364
+00:15:13,320 --> 00:15:15,709
+Look at Newton,
+who was a jerk to Leibniz,
+
+365
+00:15:15,800 --> 00:15:17,757
+and Leibniz, who was a jerk to everyone.
+
+366
+00:15:17,840 --> 00:15:19,399
+Yeah, you know,
+and I don't need to tell you
+
+367
+00:15:19,520 --> 00:15:21,511
+that gravitational waves
+are disturbances
+
+368
+00:15:21,600 --> 00:15:23,159
+in the curvature of space-time.
+
+369
+00:15:23,440 --> 00:15:26,114
+Or that the... Hey,
+you worked on the movie <i>Interstellar?</i>
+
+370
+00:15:32,520 --> 00:15:33,555
+So, what do you think?
+
+371
+00:15:34,680 --> 00:15:35,954
+I think if you were in space
+
+372
+00:15:36,080 --> 00:15:37,798
+without a shirt on, you'd die.
+
+373
+00:15:40,360 --> 00:15:42,636
+Oh. No, I am wearing a shirt.
+
+374
+00:15:42,720 --> 00:15:45,189
+It's just skintight,
+so you can see my pecs.
+
+375
+00:15:46,680 --> 00:15:47,795
+When did you get pecs?
+
+376
+00:15:49,680 --> 00:15:51,512
+Yesterday, when I made Stuart add them.
+
+377
+00:15:52,920 --> 00:15:54,991
+Howie, what I liked
+about the other story
+
+378
+00:15:55,080 --> 00:15:56,229
+was that it was real.
+
+379
+00:15:56,320 --> 00:15:58,550
+I mean, nothing in this
+actually happened to you.
+
+380
+00:15:58,920 --> 00:16:01,196
+So, it's a children's book.
+
+381
+00:16:01,280 --> 00:16:02,714
+I mean, cats don't wear hats.
+
+382
+00:16:02,800 --> 00:16:04,473
+And if someone gives you green eggs,
+
+383
+00:16:04,560 --> 00:16:07,074
+it ends with you on the toilet
+trying to make a deal with God.
+
+384
+00:16:09,560 --> 00:16:11,597
+But the real story was so sweet.
+
+385
+00:16:11,680 --> 00:16:13,353
+The little astronaut was afraid,
+
+386
+00:16:13,440 --> 00:16:16,193
+but he still went to space,
+and that's what made him brave.
+
+387
+00:16:16,280 --> 00:16:17,111
+[sighs]
+
+388
+00:16:17,200 --> 00:16:19,555
+But in space, the other astronauts...
+
+389
+00:16:20,200 --> 00:16:21,349
+made fun of him,
+
+390
+00:16:21,440 --> 00:16:24,080
+and that's a thing
+he doesn't want to relive.
+
+391
+00:16:25,440 --> 00:16:26,430
+I get that.
+
+392
+00:16:28,800 --> 00:16:30,837
+I guess it would
+just take a really brave man
+
+393
+00:16:30,920 --> 00:16:32,513
+to put an embarrassing story like that
+
+394
+00:16:32,600 --> 00:16:33,476
+out into the world,
+
+395
+00:16:33,560 --> 00:16:37,030
+just so it might help some
+frightened children not feel so alone.
+
+396
+00:16:38,200 --> 00:16:40,430
+Wow. That is quite the guilt trip.
+
+397
+00:16:43,920 --> 00:16:45,035
+Are you sure you're not Jewish?
+
+398
+00:16:49,560 --> 00:16:52,120
+I'm just a wife that is
+so proud of her husband,
+
+399
+00:16:52,240 --> 00:16:53,913
+and doesn't think that he has anything
+
+400
+00:16:54,000 --> 00:16:55,035
+to be embarrassed about.
+
+401
+00:16:55,120 --> 00:16:55,951
+Oh.
+
+402
+00:16:56,920 --> 00:16:58,433
+You're sounding less and less Jewish.
+
+403
+00:17:01,680 --> 00:17:03,318
+Hey, we just heard that you're the ones
+
+404
+00:17:03,400 --> 00:17:05,198
+who convinced
+the Nobel Laureates to come.
+
+405
+00:17:05,280 --> 00:17:06,600
+- Thank you.
+- You are welcome.
+
+406
+00:17:06,680 --> 00:17:07,590
+You guys deserve this.
+
+407
+00:17:07,680 --> 00:17:09,990
+Yeah, now get out of here,
+go talk to some smart people.
+
+408
+00:17:11,520 --> 00:17:12,351
+Wait a minute.
+
+409
+00:17:12,440 --> 00:17:16,035
+Yeah, sorry. Sometimes I forget
+you're smart because you're so sexy.
+
+410
+00:17:16,840 --> 00:17:17,989
+- I can see that.
+- Yeah.
+
+411
+00:17:19,680 --> 00:17:21,398
+Dr. Cooper. Dr. Fowler.
+
+412
+00:17:21,480 --> 00:17:23,437
+I was just telling Professor Arnold
+how you came up with
+
+413
+00:17:23,560 --> 00:17:25,471
+super-asymmetry at your wedding.
+
+414
+00:17:25,560 --> 00:17:27,153
+It's a wonderful story.
+
+415
+00:17:27,240 --> 00:17:28,514
+It really is.
+
+416
+00:17:28,600 --> 00:17:30,910
+I wouldn't say it was
+the highlight of the wedding,
+
+417
+00:17:31,000 --> 00:17:32,479
+because I've been told not to
+
+418
+00:17:32,560 --> 00:17:33,959
+for reasons I don't fully understand.
+
+419
+00:17:34,800 --> 00:17:37,440
+But what he does understand
+is how the universe works,
+
+420
+00:17:37,520 --> 00:17:38,476
+and that's what's important.
+
+421
+00:17:38,560 --> 00:17:41,154
+Not what comes out of his mouth.
+[laughs awkwardly]
+
+422
+00:17:44,520 --> 00:17:45,555
+Uh-oh.
+
+423
+00:17:46,040 --> 00:17:47,838
+I haven't been to
+a lot of parties like this,
+
+424
+00:17:47,960 --> 00:17:50,031
+but what does
+a "Physics Rumble" look like?
+
+425
+00:17:51,360 --> 00:17:53,920
+- Kind of like angry chickens.
+- Hmm.
+
+426
+00:17:54,000 --> 00:17:56,355
+Or like when puppets fight.
+
+427
+00:17:58,080 --> 00:18:00,799
+Dr. Cooper, Dr. Fowler, good to see you.
+
+428
+00:18:00,880 --> 00:18:01,950
+What are you doing here?
+
+429
+00:18:02,040 --> 00:18:03,189
+Professor Smoot invited us.
+
+430
+00:18:03,280 --> 00:18:04,918
+- We're Facebook friends.
+- Smooty!
+
+431
+00:18:07,320 --> 00:18:10,517
+Well, this is our reception, so go away.
+
+432
+00:18:10,600 --> 00:18:12,989
+Actually, Amy,
+I think we should let them stay.
+
+433
+00:18:13,080 --> 00:18:14,559
+Please, enjoy yourselves.
+
+434
+00:18:14,640 --> 00:18:16,233
+Try some pigs in blankets.
+
+435
+00:18:16,320 --> 00:18:17,640
+And yes, that is the plural.
+
+436
+00:18:18,720 --> 00:18:19,835
+- Great.
+- Thanks.
+
+437
+00:18:21,800 --> 00:18:22,790
+What are you doing?
+
+438
+00:18:22,880 --> 00:18:23,950
+If they stay,
+
+439
+00:18:24,080 --> 00:18:25,912
+everyone will see
+that their grasp on super-asymmetry
+
+440
+00:18:26,040 --> 00:18:27,110
+is tenuous at best.
+
+441
+00:18:27,720 --> 00:18:29,279
+Oh. That's clever.
+
+442
+00:18:29,360 --> 00:18:31,351
+Yeah, I don't just know
+the plurals of things, Amy.
+
+443
+00:18:33,680 --> 00:18:34,590
+Is this gonna be a problem?
+
+444
+00:18:34,680 --> 00:18:36,193
+No, no. We have a plan.
+
+445
+00:18:36,800 --> 00:18:38,837
+Dr. Campbell and Pemberton,
+
+446
+00:18:38,920 --> 00:18:40,638
+settle a bet for Dr. Fowler and me?
+
+447
+00:18:40,720 --> 00:18:42,950
+We were just discussing,
+under what conditions
+
+448
+00:18:43,040 --> 00:18:45,077
+the radiative corrections
+to super-asymmetry
+
+449
+00:18:45,160 --> 00:18:47,356
+could cause time variation
+of alpha EM?
+
+450
+00:18:47,720 --> 00:18:49,677
+I say active galactic nuclei
+
+451
+00:18:49,760 --> 00:18:51,273
+at cosmological distances
+
+452
+00:18:51,400 --> 00:18:52,595
+show a part per million deviation.
+
+453
+00:18:52,800 --> 00:18:56,839
+Dr. Cooper says this has been disproven
+recently with quasar observations.
+
+454
+00:18:57,320 --> 00:18:58,469
+What do you think?
+
+455
+00:19:03,360 --> 00:19:04,395
+I agree with you.
+
+456
+00:19:07,440 --> 00:19:08,271
+Good answer.
+
+457
+00:19:09,120 --> 00:19:11,236
+Hey, if we haven't said it before,
+
+458
+00:19:11,320 --> 00:19:14,312
+we just want to say... thank you.
+
+459
+00:19:14,640 --> 00:19:17,280
+Yeah. We couldn't have
+proven super-asymmetry without you.
+
+460
+00:19:17,360 --> 00:19:18,794
+Wait, wait. You all heard them say it.
+
+461
+00:19:18,880 --> 00:19:19,950
+They didn't do anything.
+
+462
+00:19:21,680 --> 00:19:23,034
+Sheldon. Shut up.
+
+463
+00:19:23,120 --> 00:19:25,350
+- Yeah... Well, that's rude.
+- No. Shut up.
+
+464
+00:19:25,440 --> 00:19:26,635
+Oh, the code word, thank you.
+
+465
+00:19:28,240 --> 00:19:29,674
+You know, it's strange.
+A few months ago,
+
+466
+00:19:29,760 --> 00:19:31,831
+nobody paid any attention to us,
+and now all of a sudden,
+
+467
+00:19:31,920 --> 00:19:33,274
+we're getting all these accolades.
+
+468
+00:19:33,400 --> 00:19:34,754
+Yeah, have any of you ever felt like
+
+469
+00:19:34,840 --> 00:19:36,194
+maybe you didn't deserve it?
+
+470
+00:19:36,320 --> 00:19:38,118
+Leonard, there's something
+I need to say.
+
+471
+00:19:38,200 --> 00:19:39,031
+- Shut up.
+- Okay.
+
+472
+00:19:39,840 --> 00:19:40,830
+It's crazy.
+
+473
+00:19:40,920 --> 00:19:43,355
+We conclusively proved super-asymmetry,
+
+474
+00:19:43,440 --> 00:19:46,478
+and yet somehow we,
+we still feel like impostors.
+
+475
+00:19:46,560 --> 00:19:48,039
+There should be a term for that.
+
+476
+00:19:48,120 --> 00:19:50,680
+Oh, for crying out loud,
+there is a term for that!
+
+477
+00:19:50,760 --> 00:19:52,671
+It's called "imposter syndrome"
+
+478
+00:19:52,760 --> 00:19:53,795
+and you don't have it!
+
+479
+00:19:53,920 --> 00:19:56,230
+Because you can't have it
+if you are impostors,
+
+480
+00:19:56,320 --> 00:19:57,390
+and you are!
+
+481
+00:19:57,600 --> 00:20:00,319
+We're the ones
+who discovered super-asymmetry!
+
+482
+00:20:00,400 --> 00:20:03,472
+So if anyone's gonna feel like
+they have imposter syndrome, it's us,
+
+483
+00:20:03,560 --> 00:20:06,234
+because we're not impostors! They are!
+
+484
+00:20:06,320 --> 00:20:08,470
+You're impostors and you're frauds!
+
+485
+00:20:15,400 --> 00:20:16,879
+- Is that what I would've sounded like?
+- Yeah.
+
+486
+00:20:16,960 --> 00:20:17,791
+Yikes!
+
+487
+00:20:24,960 --> 00:20:27,474
+"Once upon a time,
+there was a little astronaut
+
+488
+00:20:27,560 --> 00:20:28,709
+who was sitting in a rocket
+
+489
+00:20:28,800 --> 00:20:30,552
+waiting to go to space."
+
+490
+00:20:30,640 --> 00:20:32,119
+[electronic voice]
+<i>Three... two... one...</i>
+
+491
+00:20:32,200 --> 00:20:33,713
+[Howard] <i>"And while
+all the other astronauts</i>
+
+492
+00:20:33,800 --> 00:20:36,440
+<i>laughed and joked, he stayed quiet,</i>
+
+493
+00:20:36,520 --> 00:20:38,033
+<i>because he had a secret.</i>
+
+494
+00:20:38,320 --> 00:20:39,879
+<i>He was scared.</i>
+
+495
+00:20:40,600 --> 00:20:41,954
+<i>He had another secret, too.</i>
+
+496
+00:20:42,200 --> 00:20:44,589
+<i>He was only pretending
+to be scared to trick the alien king."</i>
+
+497
+00:20:45,000 --> 00:20:46,320
+- [growling]
+- Aha!
+
+498
+00:20:48,360 --> 00:20:49,191
+[Bernadette] <i>Howie.</i>
+
+499
+00:20:51,200 --> 00:20:52,918
+Fine. There was no alien.
+
+500
+00:20:53,240 --> 00:20:54,071
+[chuckles]
+
+501
+00:20:56,760 --> 00:20:58,910
+There was a bossy wife, though.
+We'll get to her later.
+
+502
+00:21:04,680 --> 00:21:06,671
+[theme music playing]
+

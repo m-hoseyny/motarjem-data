@@ -1,0 +1,2280 @@
+﻿1
+00:00:00,800 --> 00:00:03,268
+<i>Previously on</i>
+<i>the big bang theory...</i>
+
+2
+00:00:03,270 --> 00:00:04,937
+Sheldon, did you just figure out
+
+3
+00:00:04,939 --> 00:00:08,374
+A method for synthesizing a new
+stable super-heavy element?
+
+4
+00:00:08,376 --> 00:00:10,042
+Did I?!
+
+5
+00:00:10,044 --> 00:00:11,310
+Well, that can't be right.
+
+6
+00:00:11,312 --> 00:00:13,012
+No one's ever done that before.
+
+7
+00:00:13,014 --> 00:00:14,546
+Except me because I just did it!
+
+8
+00:00:14,548 --> 00:00:16,749
+♪ sheldon and his brain, yeah
+
+9
+00:00:16,751 --> 00:00:18,717
+♪ sheldon and his brain,
+yeah! ♪
+
+10
+00:00:18,719 --> 00:00:21,086
+I've made a horrible mistake.
+
+11
+00:00:21,088 --> 00:00:22,221
+What are you talking about?
+
+12
+00:00:22,223 --> 00:00:24,923
+This table,
+it's in square centimeters
+
+13
+00:00:24,925 --> 00:00:26,959
+I read it as square meters.
+
+14
+00:00:26,961 --> 00:00:28,460
+You know what that means?
+
+15
+00:00:28,462 --> 00:00:30,863
+That americans can't handle
+the metric system?
+
+16
+00:00:32,632 --> 00:00:36,468
+Amy, I was off
+by a factor of 10,000.
+
+17
+00:00:36,470 --> 00:00:38,804
+But the chinese team
+found the element.
+
+18
+00:00:38,806 --> 00:00:39,805
+Yeah, well, they shouldn't have.
+
+19
+00:00:39,807 --> 00:00:41,807
+My calculations were wrong.
+
+20
+00:00:41,809 --> 00:00:43,709
+The greatest scientific
+achievement of my life
+
+21
+00:00:43,711 --> 00:00:45,444
+Is based on a blunder.
+
+22
+00:00:45,446 --> 00:00:46,712
+I'm not a genius.
+
+23
+00:00:46,714 --> 00:00:48,113
+I'm a fraud.
+
+24
+00:00:48,115 --> 00:00:50,249
+You know, sheldon,
+in neuroscience,
+
+25
+00:00:50,251 --> 00:00:52,985
+We're forever finding something
+in one part of the brain
+
+26
+00:00:52,987 --> 00:00:54,486
+That we thought was
+someplace else.
+
+27
+00:00:54,488 --> 00:00:57,089
+Oh, great, now I'm
+worse than a fraud.
+
+28
+00:00:57,091 --> 00:00:59,158
+I'm practically a biologist.
+
+29
+00:01:02,028 --> 00:01:04,463
+This is <i>science Friday.</i>
+<i>I'm ira flatow.</i>
+
+30
+00:01:04,465 --> 00:01:07,800
+My guest today is responsible
+for the discovery of the first
+
+31
+00:01:07,802 --> 00:01:10,335
+Stable super-heavy element.
+
+32
+00:01:10,337 --> 00:01:11,904
+Welcome, dr. Sheldon cooper.
+
+33
+00:01:11,906 --> 00:01:13,705
+Thank you.
+
+34
+00:01:13,707 --> 00:01:15,240
+Uh, the university
+made me come here.
+
+35
+00:01:15,242 --> 00:01:16,575
+I didn't want to.
+
+36
+00:01:17,510 --> 00:01:20,612
+Uh, big fan of the show.
+
+37
+00:01:20,614 --> 00:01:23,515
+So, I understand
+that you actually discovered
+
+38
+00:01:23,517 --> 00:01:25,717
+This element by mistake.
+
+39
+00:01:25,719 --> 00:01:27,686
+(sighs heavily)
+
+40
+00:01:27,688 --> 00:01:29,555
+Yes.
+
+41
+00:01:29,557 --> 00:01:32,658
+And some people in the science
+community are calling it
+
+42
+00:01:32,660 --> 00:01:34,560
+"the wonder blunder."
+
+43
+00:01:34,562 --> 00:01:36,228
+Who? Give me their names.
+
+44
+00:01:36,230 --> 00:01:38,197
+I bet it's wolowitz.
+
+45
+00:01:38,199 --> 00:01:40,499
+It's just such
+a fascinating story.
+
+46
+00:01:40,501 --> 00:01:42,034
+Your calculations are way off,
+
+47
+00:01:42,036 --> 00:01:44,470
+But they find
+the element anyway.
+
+48
+00:01:44,472 --> 00:01:46,672
+It's like misreading
+a treasure map
+
+49
+00:01:46,674 --> 00:01:49,208
+And still finding the treasure.
+
+50
+00:01:49,210 --> 00:01:51,143
+Can we talk
+about something else?
+
+51
+00:01:51,145 --> 00:01:53,579
+Do you know that I yodel?
+
+52
+00:01:56,116 --> 00:01:57,516
+That's interesting,
+but this could be taking you
+
+53
+00:01:57,518 --> 00:02:00,152
+Down the path
+toward a nobel prize.
+
+54
+00:02:00,154 --> 00:02:01,620
+And in chemistry, no less.
+
+55
+00:02:01,622 --> 00:02:03,789
+And wouldn't
+that be unusual?
+
+56
+00:02:03,791 --> 00:02:06,191
+Because you're a physicist.
+
+57
+00:02:06,193 --> 00:02:08,494
+Yes, yes, I'd be a physicist
+with a nobel in chemistry.
+
+58
+00:02:08,496 --> 00:02:10,496
+Everyone laugh
+at the circus freak.
+
+59
+00:02:11,965 --> 00:02:14,466
+You know, I don't need to sit
+here and take this, flatow.
+
+60
+00:02:14,468 --> 00:02:16,802
+It is because of bullies
+like you,
+
+61
+00:02:16,804 --> 00:02:18,537
+Every day
+more and more americans
+
+62
+00:02:18,539 --> 00:02:20,839
+Are making the switch
+to television.
+
+63
+00:02:22,208 --> 00:02:25,811
+♪ our whole universe
+was in a hot, dense state ♪
+
+64
+00:02:25,813 --> 00:02:29,114
+♪ then nearly 14 billion years
+ago expansion started... Wait! ♪
+
+65
+00:02:29,116 --> 00:02:30,782
+♪ the earth began to cool
+
+66
+00:02:30,784 --> 00:02:33,485
+♪ the autotrophs began to drool,
+neanderthals developed tools ♪
+
+67
+00:02:33,487 --> 00:02:35,988
+♪ we built the wall
+♪ <i>we built the pyramids</i> ♪
+
+68
+00:02:35,990 --> 00:02:38,690
+♪ math, science, history,
+unraveling the mystery ♪
+
+69
+00:02:38,692 --> 00:02:40,592
+♪ that all started
+with a big bang ♪
+
+70
+00:02:40,594 --> 00:02:42,294
+♪ <i>bang!</i> ♪
+
+71
+00:02:47,867 --> 00:02:50,502
+President seibert, I don't
+know why you're yelling.
+
+72
+00:02:50,504 --> 00:02:52,905
+You're the one who made me
+go on the radio.
+
+73
+00:02:52,907 --> 00:02:55,707
+I was expecting a professional
+science interview,
+
+74
+00:02:55,709 --> 00:02:59,444
+Not an attack
+by some morning zoo shock jock.
+
+75
+00:03:01,080 --> 00:03:03,015
+Well, if the university
+needs money so badly,
+
+76
+00:03:03,017 --> 00:03:05,617
+Perhaps you should start
+a swear jar.
+
+77
+00:03:07,020 --> 00:03:09,955
+Whoa! That one's worth a dollar.
+
+78
+00:03:11,357 --> 00:03:12,824
+I know you don't like it,
+
+79
+00:03:12,826 --> 00:03:14,159
+But every time
+you do an interview,
+
+80
+00:03:14,161 --> 00:03:16,094
+It raises the profile
+of the university.
+
+81
+00:03:16,096 --> 00:03:17,763
+That translates to funding.
+
+82
+00:03:17,765 --> 00:03:18,897
+Yeah, well, I'm not just
+
+83
+00:03:18,899 --> 00:03:22,634
+Some trained monkey
+dancing for coins.
+
+84
+00:03:22,636 --> 00:03:23,735
+Of course you're not.
+
+85
+00:03:23,737 --> 00:03:25,637
+People love trained monkeys.
+
+86
+00:03:28,007 --> 00:03:29,041
+How can you not be happy?
+
+87
+00:03:29,043 --> 00:03:30,776
+You're tall, thin and famous.
+
+88
+00:03:30,778 --> 00:03:33,745
+Oh, my god,
+I'm jealous of sheldon.
+
+89
+00:03:35,114 --> 00:03:36,715
+Look, you're gonna be doing
+this stuff for a while.
+
+90
+00:03:36,717 --> 00:03:39,151
+You're just gonna have to find
+a way to get used to it.
+
+91
+00:03:39,153 --> 00:03:41,053
+But none of you know
+what this is like.
+
+92
+00:03:41,055 --> 00:03:44,189
+Being celebrated for something
+you wish you never did.
+
+93
+00:03:44,191 --> 00:03:47,259
+Mmm... You clearly haven't been
+with me at mardi gras.
+
+94
+00:03:50,897 --> 00:03:53,031
+Want to pause the video game
+and help me clean up?
+
+95
+00:03:53,033 --> 00:03:54,199
+I am cleaning up.
+
+96
+00:03:54,201 --> 00:03:56,468
+Look at the mess the joker made
+of gotham city.
+
+97
+00:03:57,937 --> 00:04:00,706
+Come on, it's your friend
+who's coming to stay here.
+
+98
+00:04:00,708 --> 00:04:02,107
+Raj grew up in india.
+
+99
+00:04:02,109 --> 00:04:04,309
+Trust me, he's seen worse.
+
+100
+00:04:05,111 --> 00:04:06,211
+Howie.
+
+101
+00:04:06,213 --> 00:04:07,446
+I promise I'll help out
+
+102
+00:04:07,448 --> 00:04:08,447
+The rest of the week.
+
+103
+00:04:08,449 --> 00:04:09,648
+The rest of the week?
+
+104
+00:04:09,650 --> 00:04:11,383
+You said it was just gonna be
+a night or two.
+
+105
+00:04:11,385 --> 00:04:12,451
+Yeah, but if I told you a week,
+
+106
+00:04:12,453 --> 00:04:13,452
+Would you have said yes?
+
+107
+00:04:13,454 --> 00:04:17,222
+No!
+Then you left me no choice.
+
+108
+00:04:17,224 --> 00:04:20,892
+I love raj, but that's
+a long time for a house guest.
+
+109
+00:04:20,894 --> 00:04:22,561
+I know, but they're
+tenting his building.
+
+110
+00:04:22,563 --> 00:04:24,830
+He can't find a hotel
+he likes that allows dogs.
+
+111
+00:04:24,832 --> 00:04:26,431
+He's bringing cinnamon?
+
+112
+00:04:26,433 --> 00:04:27,432
+For a whole week!
+
+113
+00:04:27,434 --> 00:04:29,334
+The nerve of some people.
+
+114
+00:04:32,071 --> 00:04:35,774
+Here comes
+the embarrassment express.
+
+115
+00:04:36,776 --> 00:04:39,378
+With stops at fraudville...
+
+116
+00:04:39,380 --> 00:04:41,847
+Wonderblunderberg...
+
+117
+00:04:41,849 --> 00:04:44,850
+And kansas city.
+
+118
+00:04:44,852 --> 00:04:46,118
+Because it's a hub.
+
+119
+00:04:46,120 --> 00:04:48,620
+(knocking on door)
+
+120
+00:04:48,622 --> 00:04:50,155
+Amy:
+Sheldon, can I come in?
+
+121
+00:04:50,157 --> 00:04:51,757
+Do you have cookies?
+No.
+
+122
+00:04:51,759 --> 00:04:53,558
+Good. I don't deserve cookies.
+Come in.
+
+123
+00:04:55,295 --> 00:04:56,962
+Wil...?
+
+124
+00:04:56,964 --> 00:04:57,963
+Hey, sheldon.
+
+125
+00:04:57,965 --> 00:04:58,897
+It's been a while.
+
+126
+00:04:58,899 --> 00:05:00,432
+Why are you here?
+
+127
+00:05:00,434 --> 00:05:01,500
+Amy said you were
+having a rough time,
+
+128
+00:05:01,502 --> 00:05:03,001
+And I thought maybe
+we could talk.
+
+129
+00:05:03,003 --> 00:05:03,869
+Is that okay?
+
+130
+00:05:03,871 --> 00:05:05,504
+Certainly.
+
+131
+00:05:05,506 --> 00:05:06,571
+Although...
+
+132
+00:05:06,573 --> 00:05:08,106
+Right now,
+I'm having a rough time
+
+133
+00:05:08,108 --> 00:05:09,841
+Because there's
+three people in my room,
+
+134
+00:05:09,843 --> 00:05:12,644
+And it's starting to feel
+like a discotheque.
+
+135
+00:05:14,247 --> 00:05:16,448
+Sheldon, you said you were
+unhappy getting attention
+
+136
+00:05:16,450 --> 00:05:18,784
+For something you wished
+you never did.
+
+137
+00:05:18,786 --> 00:05:20,552
+Yeah, I know a little
+something about that.
+
+138
+00:05:20,554 --> 00:05:22,654
+Oh, nonsense, wil.
+
+139
+00:05:22,656 --> 00:05:26,224
+Your endless tweets are
+not that bad.
+
+140
+00:05:26,226 --> 00:05:28,560
+I remember why
+it's been a while.
+
+141
+00:05:28,562 --> 00:05:31,129
+Sheldon, I was actually talking
+
+142
+00:05:31,131 --> 00:05:32,798
+About when I was a kid
+on <i>star trek.</i>
+
+143
+00:05:32,800 --> 00:05:35,267
+How could you not
+like getting attention
+
+144
+00:05:35,269 --> 00:05:36,735
+For playing wesley crusher?
+
+145
+00:05:36,737 --> 00:05:38,870
+You were wonderful.
+
+146
+00:05:38,872 --> 00:05:41,606
+A know-it-all boy genius
+with an eidetic memory.
+
+147
+00:05:41,608 --> 00:05:44,309
+Who couldn't relate to that?
+
+148
+00:05:45,378 --> 00:05:47,145
+Well, not everybody
+felt that way.
+
+149
+00:05:47,147 --> 00:05:48,847
+A lot of people
+really hated the character,
+
+150
+00:05:48,849 --> 00:05:51,083
+And some of them
+hated me because of it.
+
+151
+00:05:51,085 --> 00:05:52,050
+I would do interviews,
+
+152
+00:05:52,052 --> 00:05:53,752
+And people would be mean to me.
+
+153
+00:05:53,754 --> 00:05:56,088
+That just happened to me.
+
+154
+00:05:56,090 --> 00:05:57,823
+Next time you're stuck
+for a tweet,
+
+155
+00:05:57,825 --> 00:06:01,193
+Feel free to say
+what a jerk ira flatow is.
+
+156
+00:06:01,195 --> 00:06:04,229
+Sheldon, the point is
+wil learned to embrace
+
+157
+00:06:04,231 --> 00:06:07,499
+That part of his life and moved
+on to bigger and better things.
+
+158
+00:06:07,501 --> 00:06:09,000
+Wheaton:
+Yeah, I'm an author now,
+
+159
+00:06:09,002 --> 00:06:10,635
+I do public speaking,
+
+160
+00:06:10,637 --> 00:06:12,704
+And I have my own web series
+about board games.
+
+161
+00:06:12,706 --> 00:06:14,106
+Uh...
+
+162
+00:06:14,108 --> 00:06:15,941
+We're trying
+to cheer him up, so...
+
+163
+00:06:15,943 --> 00:06:17,209
+(clicks tongue)
+
+164
+00:06:21,013 --> 00:06:22,948
+I'm just saying
+that there was a time
+
+165
+00:06:22,950 --> 00:06:25,417
+When I thought I would never get
+out of wesley crusher's shadow.
+
+166
+00:06:25,419 --> 00:06:26,785
+But now,
+
+167
+00:06:26,787 --> 00:06:29,254
+It's just one small part
+of a pretty great life,
+
+168
+00:06:29,256 --> 00:06:31,356
+And it's a part
+that I'm happy is there.
+
+169
+00:06:31,358 --> 00:06:33,658
+I do see what you're saying.
+
+170
+00:06:33,660 --> 00:06:35,160
+That helps.
+
+171
+00:06:35,162 --> 00:06:36,294
+Good.
+
+172
+00:06:36,296 --> 00:06:37,496
+Would you two like to stay
+
+173
+00:06:37,498 --> 00:06:38,630
+And play trains with me?
+
+174
+00:06:38,632 --> 00:06:39,631
+Sure.
+Okay.
+
+175
+00:06:39,633 --> 00:06:40,732
+Oh, great!
+
+176
+00:06:40,734 --> 00:06:44,002
+Now...
+(clears throat)
+
+177
+00:06:44,004 --> 00:06:45,103
+I work the controls.
+
+178
+00:06:45,105 --> 00:06:46,238
+I say "all aboard."
+
+179
+00:06:46,240 --> 00:06:49,174
+You sit quietly and watch.
+
+180
+00:06:49,176 --> 00:06:51,176
+Can I blow the whistle?
+
+181
+00:06:52,645 --> 00:06:54,546
+You should probably go.
+
+182
+00:07:02,321 --> 00:07:04,489
+You're gonna brush
+your teeth on my couch?
+
+183
+00:07:04,491 --> 00:07:07,559
+No, I'm gonna brush
+cinnamon's teeth.
+
+184
+00:07:07,561 --> 00:07:08,660
+Why bother?
+
+185
+00:07:08,662 --> 00:07:09,828
+She spends half the time
+
+186
+00:07:09,830 --> 00:07:11,196
+Licking her butt.
+
+187
+00:07:12,298 --> 00:07:13,765
+And the other half
+licking my face.
+
+188
+00:07:13,767 --> 00:07:15,667
+That's why I'm brushing
+her teeth.
+
+189
+00:07:17,637 --> 00:07:19,638
+Hey, guys.
+Sorry I'm so late.
+
+190
+00:07:19,640 --> 00:07:20,605
+Did you already have dinner?
+
+191
+00:07:20,607 --> 00:07:22,240
+No, we were waiting for you.
+
+192
+00:07:22,242 --> 00:07:23,575
+Aw, that's so sweet.
+
+193
+00:07:23,577 --> 00:07:25,610
+Yeah. So what do you
+feel like making?
+
+194
+00:07:27,313 --> 00:07:28,480
+Howard, the poor thing
+
+195
+00:07:28,482 --> 00:07:29,481
+Just got home from work.
+
+196
+00:07:29,483 --> 00:07:31,650
+Let me get you a glass of wine.
+
+197
+00:07:31,652 --> 00:07:33,285
+I'll cook dinner.
+
+198
+00:07:33,287 --> 00:07:35,187
+Oh, raj, you're our guest.
+Koothrappali:
+Don't be silly.
+
+199
+00:07:35,189 --> 00:07:37,189
+Sit. You look
+like you've had a long day.
+
+200
+00:07:37,191 --> 00:07:40,025
+No, she always
+looks like that.
+
+201
+00:07:42,562 --> 00:07:45,797
+Because she married an idiot.
+
+202
+00:07:46,666 --> 00:07:48,667
+Thank you, raj.
+
+203
+00:07:48,669 --> 00:07:49,801
+Koothrappali:
+Please, this is
+
+204
+00:07:49,803 --> 00:07:51,536
+My way of thanking you
+
+205
+00:07:51,538 --> 00:07:53,338
+For letting me stay here.
+
+206
+00:07:53,340 --> 00:07:56,274
+Now, tell us all about your day.
+
+207
+00:07:56,276 --> 00:07:58,443
+Okay, um, well, first,
+
+208
+00:07:58,445 --> 00:08:00,412
+I was late to a meeting
+'cause I was stuck in traffic.
+
+209
+00:08:00,414 --> 00:08:03,415
+Well, I keep telling you to put
+that traffic app on your phone.
+
+210
+00:08:03,417 --> 00:08:05,317
+Hey, when you got home today
+complaining that you felt sick
+
+211
+00:08:05,319 --> 00:08:06,585
+From eating
+too many jelly beans,
+
+212
+00:08:06,587 --> 00:08:07,719
+Did I tell you how to fix it?
+
+213
+00:08:07,721 --> 00:08:08,787
+No.
+
+214
+00:08:10,723 --> 00:08:14,459
+I said, "aw, that must hurt,"
+and I rubbed your belly.
+
+215
+00:08:17,964 --> 00:08:20,031
+I thought of you
+the whole time.
+
+216
+00:08:23,369 --> 00:08:25,237
+All I'm saying is there's
+a time to just listen.
+
+217
+00:08:25,239 --> 00:08:26,571
+Thank you.
+
+218
+00:08:26,573 --> 00:08:27,672
+There's also a time to stop
+
+219
+00:08:27,674 --> 00:08:28,740
+Eating too many jelly beans.
+
+220
+00:08:28,742 --> 00:08:30,775
+And it's when you're ten.
+
+221
+00:08:33,713 --> 00:08:35,313
+Hello, president siebert.
+
+222
+00:08:35,315 --> 00:08:36,882
+Thank you for taking my call.
+
+223
+00:08:36,884 --> 00:08:39,684
+I just wanted you to know
+that you can now expect
+
+224
+00:08:39,686 --> 00:08:43,488
+Enthusiastic participation
+from me regarding my discovery.
+
+225
+00:08:43,490 --> 00:08:44,723
+Oh, no, no, no, no.
+
+226
+00:08:44,725 --> 00:08:46,057
+No need to thank me.
+
+227
+00:08:46,059 --> 00:08:48,927
+Thank my friend, wil wheaton.
+
+228
+00:08:48,929 --> 00:08:51,930
+For your information,
+I have nine friends, hmm?
+
+229
+00:08:53,266 --> 00:08:56,468
+Ten if we include you.
+
+230
+00:08:56,470 --> 00:08:58,603
+Nine it is.
+
+231
+00:09:01,307 --> 00:09:03,308
+Ah, it's ten.
+
+232
+00:09:03,310 --> 00:09:05,010
+I'll count wolowitz.
+
+233
+00:09:06,045 --> 00:09:07,913
+Hello, friend leonard.
+
+234
+00:09:07,915 --> 00:09:09,180
+Hey, you're in a good mood.
+
+235
+00:09:09,182 --> 00:09:11,182
+I'm in a great mood.
+
+236
+00:09:11,184 --> 00:09:13,018
+Well, you're about to be
+in an even better one.
+
+237
+00:09:13,020 --> 00:09:14,386
+I didn't want
+to say anything
+
+238
+00:09:14,388 --> 00:09:15,854
+Until I knew for sure, but...
+
+239
+00:09:15,856 --> 00:09:18,490
+I've been re-running the tests
+on your element in my lab
+
+240
+00:09:18,492 --> 00:09:20,025
+And I disproved it.
+
+241
+00:09:20,027 --> 00:09:21,693
+Your element does not exist!
+
+242
+00:09:22,929 --> 00:09:24,596
+Yeah, but what about
+the chinese research team?
+
+243
+00:09:24,598 --> 00:09:25,664
+They found it.
+
+244
+00:09:25,666 --> 00:09:27,165
+Yeah, it turns out someone added
+
+245
+00:09:27,167 --> 00:09:29,534
+Simulated signals
+to the data files.
+
+246
+00:09:29,536 --> 00:09:31,236
+They faked the results.
+
+247
+00:09:31,238 --> 00:09:32,270
+Really?
+
+248
+00:09:32,272 --> 00:09:34,005
+Yes! Do you know
+what that means?
+
+249
+00:09:34,007 --> 00:09:37,008
+That means all of this attention
+that you hate goes away.
+
+250
+00:09:37,010 --> 00:09:38,243
+So no more interviews?
+
+251
+00:09:38,245 --> 00:09:39,244
+No, it's all over.
+
+252
+00:09:39,246 --> 00:09:40,345
+I can't believe it.
+
+253
+00:09:40,347 --> 00:09:41,246
+Well, you're welcome.
+
+254
+00:09:41,248 --> 00:09:42,247
+You robbed me
+
+255
+00:09:42,249 --> 00:09:44,049
+Of my greatest achievement!
+
+256
+00:09:45,184 --> 00:09:46,184
+What?!
+
+257
+00:09:46,186 --> 00:09:49,020
+I'm back down
+to nine friends!
+
+258
+00:09:49,022 --> 00:09:52,357
+Make it eight--
+I'm sick of wolowitz, too!
+
+259
+00:09:52,359 --> 00:09:54,893
+I-I don't understand.
+
+260
+00:09:54,895 --> 00:09:56,561
+All you've done
+since you discovered
+
+261
+00:09:56,563 --> 00:09:57,862
+This stupid element
+was complain.
+
+262
+00:09:57,864 --> 00:09:59,297
+I was trying to make you happy!
+
+263
+00:09:59,299 --> 00:10:01,933
+By taking away
+my only claim to fame?
+
+264
+00:10:01,935 --> 00:10:03,535
+Well, if you wanted
+to make me happy,
+
+265
+00:10:03,537 --> 00:10:04,936
+You could have told me a joke.
+
+266
+00:10:04,938 --> 00:10:06,204
+Or shown me a cute video
+
+267
+00:10:06,206 --> 00:10:08,273
+Of a koala and an otter
+
+268
+00:10:08,275 --> 00:10:09,774
+Becoming unlikely friends.
+
+269
+00:10:09,776 --> 00:10:13,244
+Oh, there is
+no winning with you.
+
+270
+00:10:13,246 --> 00:10:15,614
+And koalas and otters don't
+even live near each other!
+
+271
+00:10:15,616 --> 00:10:18,550
+That's what makes
+their friendship unlikely!
+
+272
+00:10:18,552 --> 00:10:20,185
+Hey!
+
+273
+00:10:20,187 --> 00:10:21,486
+What's with all the yelling?
+
+274
+00:10:21,488 --> 00:10:23,622
+Leonard disproved my element.
+
+275
+00:10:23,624 --> 00:10:25,957
+Now all the attention
+is going to go away.
+
+276
+00:10:25,959 --> 00:10:27,459
+Oh, that's great.
+You must be thrilled!
+
+277
+00:10:27,461 --> 00:10:30,829
+That's it!
+I'm down to seven friends.
+
+278
+00:10:30,831 --> 00:10:34,599
+He's counting hobbits
+and superheroes, right?
+
+279
+00:10:34,601 --> 00:10:37,836
+When I thought the element
+was real, I didn't want it.
+
+280
+00:10:37,838 --> 00:10:39,671
+But now that leonard
+made it not exist,
+
+281
+00:10:39,673 --> 00:10:42,107
+I want it more
+than anything in the world.
+
+282
+00:10:42,109 --> 00:10:43,775
+The-the element never existed.
+
+283
+00:10:43,777 --> 00:10:45,477
+I didn't take it away,
+science took it away.
+
+284
+00:10:45,479 --> 00:10:46,645
+Be mad at science.
+
+285
+00:10:46,647 --> 00:10:49,581
+Don't you dare use
+science against me.
+
+286
+00:10:49,583 --> 00:10:52,183
+Science is my best friend!
+
+287
+00:10:52,185 --> 00:10:53,451
+Oh, good,
+I'm back up to eight.
+
+288
+00:10:55,021 --> 00:10:57,188
+Will you tell him
+he's out of his mind.
+
+289
+00:10:57,190 --> 00:10:58,556
+Actually, I get
+what he's saying.
+
+290
+00:10:58,558 --> 00:10:59,924
+Oh, yes! Nine!
+
+291
+00:10:59,926 --> 00:11:00,792
+Welcome back, buddy.
+
+292
+00:11:03,195 --> 00:11:05,196
+It's like if you're dating
+someone you're not that into,
+
+293
+00:11:05,198 --> 00:11:06,498
+And then they break up with you
+
+294
+00:11:06,500 --> 00:11:07,966
+And then you want them
+more than ever.
+
+295
+00:11:07,968 --> 00:11:09,701
+I have no idea what
+she's talking about.
+
+296
+00:11:09,703 --> 00:11:12,871
+But we're ganged up
+on you so I agree.
+
+297
+00:11:13,939 --> 00:11:16,074
+Okay, sheldon, what do you
+want me to do,
+
+298
+00:11:16,076 --> 00:11:17,676
+Hide the information?
+
+299
+00:11:17,678 --> 00:11:19,110
+If I don't publish it,
+
+300
+00:11:19,112 --> 00:11:20,512
+It's just a matter of time
+before someone else does.
+
+301
+00:11:20,514 --> 00:11:22,213
+No, no, of course
+you have to publish.
+
+302
+00:11:22,215 --> 00:11:24,182
+That's your responsibility
+as a scientist.
+
+303
+00:11:24,184 --> 00:11:25,817
+Doing otherwise
+would be unethical.
+
+304
+00:11:25,819 --> 00:11:27,085
+You have no choice.
+
+305
+00:11:27,087 --> 00:11:28,853
+Fine, I'll publish.
+
+306
+00:11:28,855 --> 00:11:30,422
+Can you believe this guy?
+
+307
+00:11:37,763 --> 00:11:39,798
+Aw! Raj did the dishes.
+
+308
+00:11:39,800 --> 00:11:41,366
+How do you know
+I didn't do them?
+
+309
+00:11:41,368 --> 00:11:43,001
+Because once, when all
+the knives were dirty,
+
+310
+00:11:43,003 --> 00:11:45,737
+You cut a bagel with your keys.
+
+311
+00:11:47,273 --> 00:11:49,174
+Good morning, everybody.
+
+312
+00:11:49,176 --> 00:11:51,342
+I picked up coffee
+while I was out.
+
+313
+00:11:51,344 --> 00:11:53,878
+Bernadette, here's
+your soy peppermint mocha.
+
+314
+00:11:53,880 --> 00:11:56,114
+Aw, you didn't have to do that.
+
+315
+00:11:56,116 --> 00:11:57,282
+Oh, my pleasure, and don't worry
+
+316
+00:11:57,284 --> 00:11:58,349
+About your presentation today.
+
+317
+00:11:58,351 --> 00:11:59,617
+You're gonna be great.
+
+318
+00:11:59,619 --> 00:12:01,786
+Yeah, you're gonna
+knock it out of the park.
+
+319
+00:12:01,788 --> 00:12:03,822
+What presentation
+do I have today?
+
+320
+00:12:05,357 --> 00:12:06,891
+Just go.
+
+321
+00:12:10,362 --> 00:12:12,530
+He loves you.
+
+322
+00:12:12,532 --> 00:12:13,565
+What are you doing?
+
+323
+00:12:13,567 --> 00:12:14,999
+Are you trying
+to make me look bad?
+
+324
+00:12:15,001 --> 00:12:16,501
+I'm just being
+a good house guest.
+
+325
+00:12:16,503 --> 00:12:17,969
+No, you're being
+a better husband than I am.
+
+326
+00:12:17,971 --> 00:12:19,671
+Doing the dishes,
+getting coffee,
+
+327
+00:12:19,673 --> 00:12:20,905
+Knowing about her life--
+
+328
+00:12:20,907 --> 00:12:22,841
+Who does that?
+
+329
+00:12:22,843 --> 00:12:25,410
+Oh, come on,
+I brought you one, too.
+
+330
+00:12:25,412 --> 00:12:27,145
+I don't want coffee.
+
+331
+00:12:27,147 --> 00:12:28,580
+That's why I got you
+hot chocolate.
+
+332
+00:12:28,582 --> 00:12:30,648
+Give me that.
+
+333
+00:12:30,650 --> 00:12:33,384
+Just stop showing me up.
+
+334
+00:12:33,386 --> 00:12:34,886
+Howard, listen to me.
+
+335
+00:12:34,888 --> 00:12:36,321
+You're a great husband.
+
+336
+00:12:36,323 --> 00:12:38,923
+Yes, your listening skills
+could use some work.
+
+337
+00:12:38,925 --> 00:12:42,127
+But it's amazing how far
+you've come given that you're
+
+338
+00:12:42,129 --> 00:12:45,597
+An only child raised
+by an over-protective mom.
+
+339
+00:12:45,599 --> 00:12:48,199
+Um, is this getting weird?
+
+340
+00:12:48,201 --> 00:12:49,134
+Hang on.
+
+341
+00:12:53,706 --> 00:12:56,508
+So, yes.
+
+342
+00:12:57,810 --> 00:13:00,011
+(knocking on door)
+leonard: Hey.
+
+343
+00:13:00,013 --> 00:13:02,347
+I just wanted to let you know
+that I-I posted my findings.
+
+344
+00:13:02,349 --> 00:13:03,581
+I saw.
+
+345
+00:13:03,583 --> 00:13:04,916
+And I just
+
+346
+00:13:04,918 --> 00:13:07,051
+Posted a retraction of my paper.
+
+347
+00:13:07,053 --> 00:13:10,088
+Now the whole scientific
+community knows I was wrong.
+
+348
+00:13:10,090 --> 00:13:12,690
+These things happen
+all the time, sheldon.
+
+349
+00:13:12,692 --> 00:13:13,925
+Not to me.
+
+350
+00:13:13,927 --> 00:13:16,027
+The only other retraction
+I ever had to issue
+
+351
+00:13:16,029 --> 00:13:18,696
+Was when I was seven
+and I conceded that my brother
+
+352
+00:13:18,698 --> 00:13:21,199
+Was the greatest ninja
+in east texas.
+
+353
+00:13:22,601 --> 00:13:24,669
+But that was just a ploy to get
+my face out of his armpit.
+
+354
+00:13:26,105 --> 00:13:28,339
+There he is!
+
+355
+00:13:29,608 --> 00:13:31,209
+It's my favorite superhero--
+
+356
+00:13:31,211 --> 00:13:33,878
+The retractor!
+
+357
+00:13:35,181 --> 00:13:37,816
+Come on, don't give him
+a hard time.
+
+358
+00:13:37,818 --> 00:13:39,083
+I'm sorry, cooper.
+
+359
+00:13:39,085 --> 00:13:41,152
+I retract it.
+
+360
+00:13:42,188 --> 00:13:44,122
+By the way, hofstadter,
+
+361
+00:13:44,124 --> 00:13:46,558
+Nice job disproving
+the chinese team.
+
+362
+00:13:46,560 --> 00:13:47,692
+It's not a big deal.
+
+363
+00:13:47,694 --> 00:13:49,394
+It's a huge deal.
+
+364
+00:13:49,396 --> 00:13:52,163
+Cooper, maybe physics
+just isn't your thing.
+
+365
+00:13:53,299 --> 00:13:55,166
+Have you ever considered
+a career in retail?
+
+366
+00:13:55,168 --> 00:13:58,336
+That way you could take
+things back for a living.
+
+367
+00:13:59,939 --> 00:14:00,939
+Okay, barry, that's enough.
+
+368
+00:14:00,941 --> 00:14:02,373
+Oh, no, that's okay.
+
+369
+00:14:02,375 --> 00:14:04,409
+I can fight my own battles.
+
+370
+00:14:04,411 --> 00:14:07,312
+Isn't that right, "bawwy."
+
+371
+00:14:09,048 --> 00:14:10,949
+Is...?
+
+372
+00:14:10,951 --> 00:14:13,351
+Is that a reference
+to my speech impediment?
+
+373
+00:14:14,954 --> 00:14:17,522
+That's pretty hurtful.
+
+374
+00:14:17,524 --> 00:14:18,957
+I...
+
+375
+00:14:18,959 --> 00:14:20,825
+I can't control it.
+
+376
+00:14:22,428 --> 00:14:23,494
+You're right,
+
+377
+00:14:23,496 --> 00:14:25,496
+That was uncalled for.
+
+378
+00:14:25,498 --> 00:14:26,931
+I take it back.
+
+379
+00:14:26,933 --> 00:14:27,932
+Of course you do.
+
+380
+00:14:27,934 --> 00:14:29,801
+Because you're the retractor!
+
+381
+00:14:34,273 --> 00:14:36,474
+Raj, this dinner was amazing.
+
+382
+00:14:36,476 --> 00:14:37,642
+If you're here much longer,
+
+383
+00:14:37,644 --> 00:14:39,611
+I'm gonna have
+to buy bigger clothes.
+
+384
+00:14:39,613 --> 00:14:40,612
+Nonsense.
+
+385
+00:14:40,614 --> 00:14:41,846
+You need
+a little fattening up.
+
+386
+00:14:41,848 --> 00:14:43,748
+You've been looking
+too skinny lately.
+
+387
+00:14:43,750 --> 00:14:45,149
+Aw.
+
+388
+00:14:45,151 --> 00:14:47,619
+Howie, how come you never
+say anything sweet like that?
+
+389
+00:14:47,621 --> 00:14:48,620
+What are you talking about?
+
+390
+00:14:48,622 --> 00:14:49,854
+Remember last week,
+when I asked you
+
+391
+00:14:49,856 --> 00:14:51,189
+If you were wearing spanx
+and you weren't?
+
+392
+00:14:51,191 --> 00:14:53,358
+How's that different?
+
+393
+00:14:55,027 --> 00:14:56,561
+Maybe you could try being
+more thoughtful,
+
+394
+00:14:56,563 --> 00:14:58,196
+Like your friend raj.
+
+395
+00:14:58,198 --> 00:15:00,698
+Yeah, well, maybe you could
+try being more like raj.
+
+396
+00:15:00,700 --> 00:15:01,733
+Oh, really?
+
+397
+00:15:01,735 --> 00:15:02,767
+Yeah, yeah.
+
+398
+00:15:02,769 --> 00:15:04,102
+He packed me
+a lunch this morning.
+
+399
+00:15:04,104 --> 00:15:07,372
+And there was a note inside
+that said, "go get 'em."
+
+400
+00:15:07,374 --> 00:15:09,908
+Like I don't do enough
+around here.
+
+401
+00:15:09,910 --> 00:15:11,242
+Now I need
+to pack your lunch?
+
+402
+00:15:11,244 --> 00:15:12,977
+And by the way, why do you need
+a note telling you
+
+403
+00:15:12,979 --> 00:15:14,345
+To "go get 'em"?
+You're a grown man!
+
+404
+00:15:14,347 --> 00:15:15,480
+You should know to "go get 'em"!
+
+405
+00:15:16,615 --> 00:15:17,982
+I do know to "go get 'em,"
+
+406
+00:15:17,984 --> 00:15:19,550
+But sometimes it's nice
+to have emotional support
+
+407
+00:15:19,552 --> 00:15:22,020
+When I'm going and getting them!
+
+408
+00:15:22,022 --> 00:15:24,522
+Hey, hey, do you
+hear yourselves?
+
+409
+00:15:24,524 --> 00:15:27,725
+Let's just, you know, all calm
+down and take a step back.
+
+410
+00:15:27,727 --> 00:15:29,861
+This is stupid.
+
+411
+00:15:29,863 --> 00:15:31,062
+Why are we fighting?
+
+412
+00:15:31,064 --> 00:15:32,096
+I don't know.
+
+413
+00:15:32,098 --> 00:15:33,531
+I guess I was just feeling
+
+414
+00:15:33,533 --> 00:15:35,366
+Like I'm a lousy husband.
+
+415
+00:15:35,368 --> 00:15:36,868
+You're not a lousy husband.
+
+416
+00:15:36,870 --> 00:15:38,236
+You're a great husband.
+
+417
+00:15:38,238 --> 00:15:40,438
+I was the one feeling
+like a lousy wife.
+
+418
+00:15:40,440 --> 00:15:42,674
+Are you kidding?
+You're the best.
+
+419
+00:15:42,676 --> 00:15:44,242
+I know what the problem is.
+
+420
+00:15:44,244 --> 00:15:45,777
+It's him!
+
+421
+00:15:46,745 --> 00:15:48,913
+Oh, what did I do?
+
+422
+00:15:48,915 --> 00:15:51,249
+You made us feel like we're
+not trying hard enough.
+
+423
+00:15:51,251 --> 00:15:52,884
+Yeah, we were totally fine
+half-assing our marriage
+
+424
+00:15:52,886 --> 00:15:54,819
+Till you showed up.
+
+425
+00:15:54,821 --> 00:15:57,588
+Look, I'm sorry
+you're upset with me,
+
+426
+00:15:57,590 --> 00:15:59,223
+But I just have to say
+it's nice to see
+
+427
+00:15:59,225 --> 00:16:00,792
+The two of you on the same page.
+
+428
+00:16:00,794 --> 00:16:02,527
+Oh, it does feel good
+
+429
+00:16:02,529 --> 00:16:04,062
+To have you backing
+me up for once.
+
+430
+00:16:04,064 --> 00:16:05,697
+I back you up all the time!
+
+431
+00:16:05,699 --> 00:16:07,865
+That is not...
+He's doing it again!
+What is wrong with you?!
+
+432
+00:16:10,336 --> 00:16:12,070
+I can't believe
+they kicked you out.
+
+433
+00:16:12,072 --> 00:16:15,707
+I can't believe
+they're still married.
+
+434
+00:16:15,709 --> 00:16:19,243
+Oh, no, I forgot cinnamon's
+toothbrush at howard's.
+
+435
+00:16:19,245 --> 00:16:21,779
+I guess you're sharing
+with daddy again.
+
+436
+00:16:27,052 --> 00:16:29,220
+(whispering):
+Bark once if you need me
+to call peta.
+
+437
+00:16:32,257 --> 00:16:34,993
+What's that animal doing
+in our apartment?
+
+438
+00:16:34,995 --> 00:16:37,195
+Oh, relax, she's in her crate.
+She can't get out.
+
+439
+00:16:37,197 --> 00:16:38,963
+I have two words for you:
+
+440
+00:16:38,965 --> 00:16:40,999
+<i>Jurassic park.</i>
+
+441
+00:16:41,001 --> 00:16:44,268
+This day just keeps
+getting worse and worse.
+
+442
+00:16:44,270 --> 00:16:45,737
+You know, if it makes
+you feel any better...
+
+443
+00:16:45,739 --> 00:16:46,704
+It probably won't.
+
+444
+00:16:46,706 --> 00:16:47,772
+You're probably right.
+
+445
+00:16:47,774 --> 00:16:50,942
+Sheldon, it's a beautiful night.
+
+446
+00:16:50,944 --> 00:16:53,544
+Why don't you and I
+go for a nice walk together?
+
+447
+00:16:53,546 --> 00:16:55,980
+Oh, everything is just sex
+with you isn't it?
+
+448
+00:16:57,616 --> 00:17:00,184
+Sheldon, I think
+you might find the support
+
+449
+00:17:00,186 --> 00:17:01,819
+You're looking for,
+if you realize
+
+450
+00:17:01,821 --> 00:17:03,955
+That relationships
+are a give and take.
+
+451
+00:17:03,957 --> 00:17:05,423
+She can only be there for you
+
+452
+00:17:05,425 --> 00:17:07,291
+As much as you are for her.
+
+453
+00:17:07,293 --> 00:17:09,193
+Thank you, rajesh.
+
+454
+00:17:09,195 --> 00:17:11,496
+And, amy, you need
+to be patient with sheldon,
+
+455
+00:17:11,498 --> 00:17:15,033
+Instead of pressuring him to
+accept intimacy on your terms.
+
+456
+00:17:16,068 --> 00:17:18,302
+You should probably go.
+
+457
+00:17:24,276 --> 00:17:26,978
+I'm ira flatow,
+and this is <i>science Friday.</i>
+
+458
+00:17:26,980 --> 00:17:29,047
+I'd like to welcome back
+dr. Sheldon cooper,
+
+459
+00:17:29,049 --> 00:17:31,215
+Who thought
+he had discovered
+
+460
+00:17:31,217 --> 00:17:33,885
+A new super-heavy element
+only to have it disproved
+
+461
+00:17:33,887 --> 00:17:36,487
+By my next guest,
+dr. Leonard hofstadter.
+
+462
+00:17:36,489 --> 00:17:37,555
+Welcome to <i>science</i> Friday,
+gentlemen.
+
+463
+00:17:37,557 --> 00:17:38,990
+Thanks.
+Thank you.
+
+464
+00:17:38,992 --> 00:17:41,526
+Ira, if I may,
+I'd like to apologize
+
+465
+00:17:41,528 --> 00:17:43,561
+For my behavior last week.
+
+466
+00:17:43,563 --> 00:17:45,229
+It's all right.
+
+467
+00:17:45,231 --> 00:17:48,433
+Now, isn't there something
+you'd like to say to me?
+
+468
+00:17:49,501 --> 00:17:51,402
+No.
+
+469
+00:17:52,137 --> 00:17:54,138
+Now, dr. Hofstadter.
+
+470
+00:17:54,140 --> 00:17:55,440
+Can you walk us
+through the process
+
+471
+00:17:55,442 --> 00:17:57,375
+You used to disprove his theory?
+
+472
+00:17:57,377 --> 00:18:00,044
+Well...
+I believe I can answer that.
+
+473
+00:18:00,046 --> 00:18:01,979
+He asked me.
+
+474
+00:18:01,981 --> 00:18:03,247
+Fine.
+
+475
+00:18:03,249 --> 00:18:04,282
+As I was saying...
+
+476
+00:18:04,284 --> 00:18:05,783
+You're telling it wrong.
+Ira...
+
+477
+00:18:05,785 --> 00:18:07,819
+To really understand
+the story here,
+
+478
+00:18:07,821 --> 00:18:09,387
+You have to start
+at the very beginning:
+
+479
+00:18:09,389 --> 00:18:12,423
+A small town in east texas,
+where a young genius named...
+
+480
+00:18:12,425 --> 00:18:14,292
+Sheldon...
+That's right, sheldon cooper.
+
+481
+00:18:14,294 --> 00:18:17,562
+He was bitten
+by his neighbor's dog,
+
+482
+00:18:17,564 --> 00:18:19,430
+Leading to his first
+scientific breakthrough--
+
+483
+00:18:19,432 --> 00:18:21,632
+The doggie death-ray.
+
+484
+00:18:21,634 --> 00:18:24,068
+Which, sadly, he couldn't build
+
+485
+00:18:24,070 --> 00:18:26,904
+Because santa wouldn't bring him
+enriched uranium.
+
+486
+00:18:26,906 --> 00:18:29,674
+I mean, I'd really like
+to hear it from dr. Hofstadter,
+
+487
+00:18:29,676 --> 00:18:30,975
+If it's okay with you.
+
+488
+00:18:30,977 --> 00:18:32,910
+What a surprise.
+
+489
+00:18:32,912 --> 00:18:35,613
+Did-did you invite me back
+just so you could ignore me?
+
+490
+00:18:35,615 --> 00:18:37,448
+Actually, I didn't invite you.
+
+491
+00:18:37,450 --> 00:18:38,950
+You came in, you took a seat,
+
+492
+00:18:38,952 --> 00:18:41,819
+And I'm not comfortable
+with confrontation.
+
+493
+00:18:43,622 --> 00:18:46,057
+Leonard:
+Sheldon, this interview
+is supposed to be about me.
+
+494
+00:18:46,059 --> 00:18:48,259
+Sheldon:
+Well, that seems like a snooze.
+
+495
+00:18:48,261 --> 00:18:51,095
+Even for public radio.
+
+496
+00:18:51,097 --> 00:18:52,997
+You know, if we did
+a shot every time
+
+497
+00:18:52,999 --> 00:18:54,198
+They said something
+embarrassing,
+
+498
+00:18:54,200 --> 00:18:56,334
+This would be one hell
+of a drinking game.
+
+499
+00:18:56,336 --> 00:18:58,536
+A little early
+for alcohol, isn't it?
+
+500
+00:18:58,538 --> 00:19:00,338
+Sheldon:
+You know, I don't just say smart
+things about science.
+
+501
+00:19:00,340 --> 00:19:01,839
+I also yodel.
+
+502
+00:19:01,841 --> 00:19:04,909
+(sheldon yodeling)
+
+503
+00:19:08,347 --> 00:19:10,915
+I'll get the vodka.
+
+504
+00:19:10,917 --> 00:19:12,483
+<font color="#ffff00">Captioning sponsored by cbs,</font>
+<font color="#ffff00">warner bros. Television</font>
+
+505
+00:19:12,485 --> 00:19:14,051
+<font color="#ffff00">And toyota.</font>
+
+506
+00:19:14,053 --> 00:19:15,920
+Captioned by
+<font color="#00ffff">media access group at wgbh</font>
+<font color="#00ffff">access.Wgbh.Org</font>
+

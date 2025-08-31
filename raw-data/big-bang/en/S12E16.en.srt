@@ -1,0 +1,1687 @@
+﻿1
+00:00:03,360 --> 00:00:05,078
+All right, Professor Proton fans,
+
+2
+00:00:05,160 --> 00:00:09,074
+get ready to meet Dr. Sheldon Cooper
+and Dr. Amy Farrah Fowler,
+
+3
+00:00:09,160 --> 00:00:13,199
+a pair of real life scientists
+who may win the Nobel Prize.
+
+4
+00:00:13,600 --> 00:00:17,878
+That's like the Kids' Choice Award,
+but with more science and less slime.
+
+5
+00:00:20,240 --> 00:00:21,560
+Hi. Thanks for having us.
+
+6
+00:00:21,760 --> 00:00:24,513
+Kids' Choice...
+Why would they let kids choose anything?
+
+7
+00:00:24,600 --> 00:00:25,999
+They're basically human larva.
+
+8
+00:00:27,960 --> 00:00:29,871
+Well, they are kind
+of our target audience.
+
+9
+00:00:33,960 --> 00:00:35,155
+Greetings, children.
+
+10
+00:00:36,040 --> 00:00:37,838
+- Toys, am I right?
+- [both chuckle]
+
+11
+00:00:38,640 --> 00:00:40,358
+He is. He has hundreds of them!
+
+12
+00:00:41,880 --> 00:00:43,075
+So, you two have discovered something
+
+13
+00:00:43,520 --> 00:00:45,272
+that a lot of people
+are really excited about.
+
+14
+00:00:45,560 --> 00:00:46,630
+[chuckles] We have.
+
+15
+00:00:47,000 --> 00:00:48,513
+Now, before you explain it,
+
+16
+00:00:48,680 --> 00:00:51,354
+keep in mind that
+our average viewer is this many.
+
+17
+00:00:53,040 --> 00:00:55,998
+Okay. Imagine you're looking
+in a mirror.
+
+18
+00:00:56,200 --> 00:01:00,239
+The image you see looks just like you.
+That's called symmetrical.
+
+19
+00:01:00,720 --> 00:01:03,030
+Now, imagine you have a billion mirrors
+
+20
+00:01:03,120 --> 00:01:06,192
+and each of them reflects
+one thing about you correctly
+
+21
+00:01:06,280 --> 00:01:08,590
+and a billion things
+about you incorrectly,
+
+22
+00:01:08,680 --> 00:01:10,956
+and imagine the set of incorrect things
+
+23
+00:01:11,040 --> 00:01:14,192
+are floating in
+an abstract n-dimensional hyperspace.
+
+24
+00:01:14,640 --> 00:01:17,758
+Now, imagine there was never
+a mirror to begin with.
+
+25
+00:01:20,120 --> 00:01:22,714
+- Oh, was that a doorbell?
+- I didn't hear anything.
+
+26
+00:01:24,840 --> 00:01:25,875
+[doorbell rings]
+
+27
+00:01:26,680 --> 00:01:30,355
+Huh, there it is again.
+Sheldon, why don't you answer it?
+
+28
+00:01:31,720 --> 00:01:32,915
+But I don't know who it is.
+
+29
+00:01:33,200 --> 00:01:36,431
+Maybe it's a special guest
+who I invited just to surprise you.
+
+30
+00:01:36,520 --> 00:01:38,352
+Why don't you open it up and find out?
+
+31
+00:01:38,840 --> 00:01:40,751
+This is a terrible message
+to send to children.
+
+32
+00:01:41,160 --> 00:01:44,232
+Children, you never open the door if
+you don't know who's on the other side.
+
+33
+00:01:44,320 --> 00:01:46,311
+You always make
+your mommy or daddy do it
+
+34
+00:01:46,400 --> 00:01:49,631
+while you hide under the bed and try to
+imagine what your superhero name will be
+
+35
+00:01:49,720 --> 00:01:51,040
+when you avenge their deaths.
+
+36
+00:01:53,120 --> 00:01:53,951
+I'll get it.
+
+37
+00:01:54,640 --> 00:01:56,517
+But it can't be the Silver Shadow.
+That's mine.
+
+38
+00:01:59,320 --> 00:02:00,151
+Hello.
+
+39
+00:02:03,200 --> 00:02:05,271
+Captain on the bridge!
+Captain on the bridge!
+
+40
+00:02:07,560 --> 00:02:08,675
+You're William Shatner.
+
+41
+00:02:08,840 --> 00:02:09,750
+You can call me Bill.
+
+42
+00:02:10,080 --> 00:02:11,434
+- Ooh, can I call you Captain?
+- No.
+
+43
+00:02:11,520 --> 00:02:12,635
+- Please?
+- [softly] No.
+
+44
+00:02:14,600 --> 00:02:15,431
+[whispering] Please?
+
+45
+00:02:16,080 --> 00:02:16,956
+Sure.
+
+46
+00:02:17,040 --> 00:02:18,314
+[chuckles]
+
+47
+00:02:18,600 --> 00:02:20,796
+[stammers] Will you call me
+Science Officer Cooper?
+
+48
+00:02:20,960 --> 00:02:21,950
+This has gotta stop.
+
+49
+00:02:23,880 --> 00:02:25,393
+I think you know how to make it stop.
+
+50
+00:02:25,880 --> 00:02:27,996
+Put her there, Science Officer Cooper!
+
+51
+00:02:31,000 --> 00:02:33,230
+[on video] <i>Put her there,
+Science Officer Cooper!</i>
+
+52
+00:02:33,520 --> 00:02:34,590
+[Sheldon vomits]
+
+53
+00:02:37,400 --> 00:02:38,879
+Oh, poor Shatner.
+
+54
+00:02:39,440 --> 00:02:41,477
+Poor Shatner? I have to eat lunch now.
+
+55
+00:02:43,720 --> 00:02:46,553
+Look, Sheldon's pretty embarrassed,
+so when he gets here we should...
+
+56
+00:02:46,920 --> 00:02:48,399
+- Make fun of him? [chuckles]
+- A lot.
+
+57
+00:02:48,880 --> 00:02:50,518
+Guys, don't you think
+that's a little mean?
+
+58
+00:02:50,800 --> 00:02:51,676
+Yeah.
+
+59
+00:02:51,760 --> 00:02:53,034
+Okay, just so we're all
+on the same page.
+
+60
+00:02:53,120 --> 00:02:54,110
+[Howard laughs]
+
+61
+00:02:54,200 --> 00:02:55,554
+- Hello.
+- [all] Hey.
+
+62
+00:02:55,640 --> 00:02:58,712
+So, Sheldon,
+did you get William Shatner's autograph,
+
+63
+00:02:58,800 --> 00:03:00,677
+or maybe his
+dry cleaning bill? [chuckles]
+
+64
+00:03:01,400 --> 00:03:02,993
+Very funny. Get it all out.
+
+65
+00:03:03,480 --> 00:03:05,596
+- Like you did on William Shatner?
+- [all laugh]
+
+66
+00:03:06,800 --> 00:03:08,279
+Raj, do you have something to add?
+
+67
+00:03:08,920 --> 00:03:11,070
+You brought shame
+upon yourself and your family.
+
+68
+00:03:12,160 --> 00:03:13,798
+It's not funny, but it's true.
+
+69
+00:03:15,120 --> 00:03:17,634
+I will admit the meeting
+did not go the way I wanted.
+
+70
+00:03:17,920 --> 00:03:18,751
+Because you barfed
+
+71
+00:03:18,840 --> 00:03:20,194
+[imitating Shatner]
+where no man has barfed before.
+
+72
+00:03:20,280 --> 00:03:21,793
+[all laughing]
+
+73
+00:03:22,600 --> 00:03:24,796
+Well, the next time I meet him,
+it will go better.
+
+74
+00:03:25,760 --> 00:03:27,717
+Next time? What makes you think
+there's gonna be a next time?
+
+75
+00:03:28,520 --> 00:03:31,034
+Oh, Wil will give me another chance.
+He thinks the world of me.
+
+76
+00:03:31,640 --> 00:03:35,156
+Aw. One of the reasons
+I love you is you actually believe that.
+
+77
+00:03:37,200 --> 00:03:38,031
+Thank you.
+
+78
+00:03:40,800 --> 00:03:44,031
+<i>Our whole universe
+was in a hot dense state</i>
+
+79
+00:03:44,160 --> 00:03:47,391
+<i>Then nearly fourteen billion years ago
+expansion started...</i>
+
+80
+00:03:47,480 --> 00:03:48,311
+<i>Wait!</i>
+
+81
+00:03:48,400 --> 00:03:49,515
+<i>The earth began to cool</i>
+
+82
+00:03:49,600 --> 00:03:50,829
+<i>The autotrophs began to drool</i>
+
+83
+00:03:50,920 --> 00:03:52,399
+<i>Neanderthals developed tools</i>
+
+84
+00:03:52,480 --> 00:03:54,357
+<i>We built a wall
+We built the pyramids</i>
+
+85
+00:03:54,440 --> 00:03:57,193
+<i>Math, science, history
+Unraveling the mystery</i>
+
+86
+00:03:57,280 --> 00:03:59,032
+<i>It all started with the Big Bang!</i>
+
+87
+00:03:59,120 --> 00:04:00,110
+<i>Bang!</i>
+
+88
+00:04:09,000 --> 00:04:13,039
+Wil Wheaton. Wil Wheaton. Wil Wheaton.
+
+89
+00:04:19,360 --> 00:04:20,191
+[doorbell ringing]
+
+90
+00:04:20,320 --> 00:04:24,837
+Wil Wheaton. Wil Wheaton. Wil Wheaton.
+
+91
+00:04:27,840 --> 00:04:28,910
+Now is not a good time, Sheldon.
+
+92
+00:04:29,880 --> 00:04:31,200
+- For what?
+- You.
+
+93
+00:04:32,960 --> 00:04:34,553
+No. I need to apologize.
+
+94
+00:04:34,920 --> 00:04:35,955
+Apology accepted.
+
+95
+00:04:36,040 --> 00:04:37,713
+[Joe Manganiello]
+Wil, come on! I cast fireball.
+
+96
+00:04:37,800 --> 00:04:39,359
+You need to roll your dexterity save.
+
+97
+00:04:39,440 --> 00:04:40,635
+I'll be right there!
+
+98
+00:04:41,360 --> 00:04:43,749
+- Are you playing <i>Dungeons & Dragons?</i>
+- No.
+
+99
+00:04:44,120 --> 00:04:45,394
+[Manganiello]
+Would you hurry up, man?
+
+100
+00:04:45,480 --> 00:04:47,835
+The map says
+this dungeon's full of dragons!
+
+101
+00:04:49,480 --> 00:04:50,311
+Still no.
+
+102
+00:04:51,800 --> 00:04:52,790
+Who are you playing with?
+
+103
+00:04:53,080 --> 00:04:55,356
+[sighs] It's just some friends.
+You don't know them.
+
+104
+00:04:55,760 --> 00:04:57,080
+[Shatner]
+Wheaton, get back here!
+
+105
+00:04:57,160 --> 00:05:01,119
+Hobgoblins are at the gate and you're
+at the door buying Girl Scout cookies.
+
+106
+00:05:04,240 --> 00:05:05,674
+- Is that William...
+- Nope!
+
+107
+00:05:10,400 --> 00:05:12,789
+Hey, you guys wanna
+read my fan fiction mashup,
+
+108
+00:05:13,080 --> 00:05:14,593
+<i>Captain Marvelous Mrs. Maisel?</i>
+
+109
+00:05:16,520 --> 00:05:17,840
+- [all] No. Nope.
+- Absolutely not.
+
+110
+00:05:18,200 --> 00:05:19,634
+You don't even know what it's about.
+
+111
+00:05:19,920 --> 00:05:22,673
+Is it about a superhero who
+finds her voice by doing stand-up?
+
+112
+00:05:23,160 --> 00:05:25,276
+That's so much better than what I had!
+
+113
+00:05:27,040 --> 00:05:29,031
+Mine is just a Jewish girl that flies.
+
+114
+00:05:31,280 --> 00:05:32,270
+I'd read that.
+
+115
+00:05:33,360 --> 00:05:37,433
+Guys! Guys! Wil Wheaton hosts
+a secret celebrity <i>D&D</i> game.
+
+116
+00:05:37,680 --> 00:05:38,750
+- How do you know?
+- Who was there?
+
+117
+00:05:38,960 --> 00:05:39,950
+Why are you damp?
+
+118
+00:05:41,560 --> 00:05:43,995
+I was trying to peek in Wil's window
+and he turned the sprinklers on.
+
+119
+00:05:45,480 --> 00:05:47,676
+Oh, that means
+they must be really famous.
+
+120
+00:05:48,000 --> 00:05:49,877
+I'm almost positive
+I heard William Shatner.
+
+121
+00:05:49,960 --> 00:05:51,917
+- [Howard gasps]
+- I wonder who else is playing.
+
+122
+00:05:52,160 --> 00:05:56,074
+I bet we can use graph theory
+to determine who Wil knows
+
+123
+00:05:56,160 --> 00:05:57,673
+and who's likely to play <i>D&D.</i>
+
+124
+00:05:57,760 --> 00:05:59,114
+- [Howard] Yes.
+- Okay.
+
+125
+00:05:59,640 --> 00:06:03,190
+Obviously, he's connected
+to the whole <i>Next Gen</i> cast.
+
+126
+00:06:04,000 --> 00:06:05,434
+So this is the rest of our night, huh?
+
+127
+00:06:07,560 --> 00:06:10,029
+Oh, no. This is the rest of our lives.
+
+128
+00:06:12,880 --> 00:06:16,271
+And Josh Brolin gets you
+to every Avenger.
+
+129
+00:06:17,960 --> 00:06:20,520
+Kevin Smith's in this article
+about celebrities who play <i>D&D!</i>
+
+130
+00:06:20,840 --> 00:06:24,037
+Oh! And he was on Wil's podcast,
+so they know each other.
+
+131
+00:06:24,120 --> 00:06:26,430
+Go on his Instagram,
+see if you can find anything.
+
+132
+00:06:26,640 --> 00:06:29,837
+Yep. He posted something an hour ago.
+"Hashtag game night."
+
+133
+00:06:30,600 --> 00:06:32,159
+That looks like Wil's house.
+
+134
+00:06:33,240 --> 00:06:36,312
+William Shatner? Kevin Smith!
+Who else could be there?
+
+135
+00:06:36,760 --> 00:06:38,876
+Do you see what I see over his shoulder?
+
+136
+00:06:40,160 --> 00:06:41,070
+Is that a ghost?
+
+137
+00:06:43,280 --> 00:06:44,679
+I think it's Stuart.
+
+138
+00:06:47,960 --> 00:06:50,190
+That is Stuart! What's he doing there?
+
+139
+00:06:51,200 --> 00:06:52,429
+Maybe he died in Wil's house
+
+140
+00:06:52,520 --> 00:06:54,272
+and he can't leave
+until he solves his own murder.
+
+141
+00:06:57,240 --> 00:06:59,754
+Why would Wil invite Stuart and not us?
+
+142
+00:07:00,800 --> 00:07:03,440
+- I know the answer.
+- Eh, we all know the answer.
+
+143
+00:07:19,360 --> 00:07:20,873
+- Hey, guys.
+- You're home late.
+
+144
+00:07:22,840 --> 00:07:27,914
+Uh, yeah. I had a crazy night.
+I went to the pharmacy.
+
+145
+00:07:28,840 --> 00:07:30,990
+I like to be there when
+the new decongestants drop.
+
+146
+00:07:32,480 --> 00:07:35,199
+Cut the crap. We know where you were.
+We know what you were doing.
+
+147
+00:07:35,400 --> 00:07:37,994
+Yeah, I just told you.
+I was at CVS breathing my ass off.
+
+148
+00:07:39,000 --> 00:07:40,320
+Oh, you were breathing all right.
+
+149
+00:07:40,400 --> 00:07:42,755
+You were breathing
+the rarefied air of celebrities.
+
+150
+00:07:43,000 --> 00:07:43,910
+I don't know what you're talking about.
+
+151
+00:07:44,000 --> 00:07:45,149
+Then why are you trembling?
+
+152
+00:07:45,440 --> 00:07:46,271
+I'm always trembling.
+
+153
+00:07:47,120 --> 00:07:49,999
+We know you were at Wil's <i>D&D</i> game.
+We saw you on Instagram.
+
+154
+00:07:50,240 --> 00:07:51,639
+We just wanna know how you got invited.
+
+155
+00:07:53,080 --> 00:07:55,435
+I can't talk about it
+or they won't invite me back next week.
+
+156
+00:07:56,160 --> 00:07:57,639
+So, there's another game next week!
+
+157
+00:07:57,720 --> 00:07:58,790
+No! I didn't mean to say that.
+
+158
+00:07:59,360 --> 00:08:01,351
+- Who's in it?
+- I can't tell you.
+
+159
+00:08:01,440 --> 00:08:03,397
+- How do we get invited?
+- I don't know!
+
+160
+00:08:03,480 --> 00:08:06,438
+How many hit dice are
+they playing the wereboar as having?
+
+161
+00:08:06,720 --> 00:08:10,236
+Twelve D-eight plus 24!
+[shouts] I mean, I don't know!
+
+162
+00:08:13,320 --> 00:08:14,469
+[cell phone ringing]
+
+163
+00:08:16,960 --> 00:08:17,791
+Hey, Stuart.
+
+164
+00:08:18,080 --> 00:08:19,832
+I don't wanna play anymore.
+It's too much pressure.
+
+165
+00:08:21,560 --> 00:08:23,870
+- Why, what happened?
+- I've said too much.
+
+166
+00:08:24,240 --> 00:08:25,639
+You haven't said anything.
+
+167
+00:08:26,560 --> 00:08:28,836
+- Not to you, to them.
+- Who's them?
+
+168
+00:08:29,040 --> 00:08:30,792
+Ahh! Now I have said too much!
+
+169
+00:08:35,560 --> 00:08:36,880
+Wait. You blocked your number, right?
+
+170
+00:08:37,200 --> 00:08:39,919
+Relax. This is not my
+first creepy phone call.
+
+171
+00:08:41,640 --> 00:08:44,917
+It's like riding a bike,
+slowly past a girl's house.
+
+172
+00:08:45,160 --> 00:08:46,195
+[line ringing]
+
+173
+00:08:47,680 --> 00:08:48,511
+[Wil over phone] <i>Hello?</i>
+
+174
+00:08:48,600 --> 00:08:50,557
+[imitating Shatner]
+Wil, Bill Shatner here.
+
+175
+00:08:53,240 --> 00:08:54,071
+[Wil] <i>Is this Howard?</i>
+
+176
+00:08:55,840 --> 00:08:58,275
+[imitating Shatner]
+Of course not. It's... Shatner.
+
+177
+00:08:59,200 --> 00:09:02,431
+If you don't believe me,
+ask my good friend, Christopher Walken.
+
+178
+00:09:02,840 --> 00:09:03,750
+[imitating Walken] Hello.
+
+179
+00:09:03,840 --> 00:09:06,354
+Bill and I are just hanging out...
+
+180
+00:09:09,040 --> 00:09:10,792
+at the Polo Lounge.
+
+181
+00:09:11,160 --> 00:09:12,833
+Mr. Shatner, Mr. Walken,
+
+182
+00:09:12,920 --> 00:09:14,433
+- here are your martinis.
+- [clinks]
+
+183
+00:09:14,760 --> 00:09:17,229
+- [whispering] What are you doing?
+- [whispering] I'm filling out the world.
+
+184
+00:09:17,520 --> 00:09:18,999
+- [whispering] You're ruining it!
+- [Wil] <i>No, he's not.</i>
+
+185
+00:09:19,120 --> 00:09:20,076
+Thanks, Wil!
+
+186
+00:09:28,960 --> 00:09:30,997
+Sheldon, why are you walking everywhere?
+Just get a horse.
+
+187
+00:09:31,440 --> 00:09:33,033
+I had a horse. It got hit by a train.
+
+188
+00:09:34,760 --> 00:09:35,636
+Get another one.
+
+189
+00:09:35,760 --> 00:09:38,559
+I can't just replace Chauncey.
+I'm still in the grieving process.
+
+190
+00:09:39,400 --> 00:09:40,390
+[cell phone ringing]
+
+191
+00:09:42,560 --> 00:09:43,356
+Hey.
+
+192
+00:09:43,440 --> 00:09:45,875
+Hey, Leonard. I have an opening
+in my <i>D&D</i> game next week,
+
+193
+00:09:45,960 --> 00:09:47,951
+and I was wondering
+if you were interested in playing.
+
+194
+00:09:48,440 --> 00:09:49,874
+Yes! Thank you.
+
+195
+00:09:49,960 --> 00:09:51,030
+<i>Okay, great.</i>
+
+196
+00:09:51,200 --> 00:09:53,430
+Now, here's the thing.
+You can't tell anyone.
+
+197
+00:09:53,680 --> 00:09:56,798
+I'm serious. Not Howard, not Raj
+and certainly not Sheldon.
+
+198
+00:09:57,480 --> 00:09:58,390
+Okay.
+
+199
+00:09:58,560 --> 00:10:00,631
+I'm really sorry to put you in
+a position where you have lie...
+
+200
+00:10:00,720 --> 00:10:01,551
+See you there!
+
+201
+00:10:04,360 --> 00:10:09,150
+You come face-to-face with a massive
+monster with a gaping maw full of teeth,
+
+202
+00:10:09,520 --> 00:10:12,717
+three huge legs and flailing tentacles.
+
+203
+00:10:13,840 --> 00:10:14,636
+What do you do?
+
+204
+00:10:15,640 --> 00:10:18,280
+[sighs] Fellas, it looks like
+we're facing an otyugh.
+
+205
+00:10:21,440 --> 00:10:23,238
+- Here's the plan...
+- Hold on there, Bill.
+
+206
+00:10:25,040 --> 00:10:25,871
+Now what, Kareem?
+
+207
+00:10:28,080 --> 00:10:30,993
+How do we know it's not a neo-otyugh?
+
+208
+00:10:31,520 --> 00:10:34,194
+Same way I know the difference
+between an owlbear and a bugbear.
+
+209
+00:10:34,640 --> 00:10:36,153
+Does that answer your question?
+
+210
+00:10:37,480 --> 00:10:38,311
+Nope.
+
+211
+00:10:41,960 --> 00:10:43,758
+Look, there's only
+one way to settle this.
+
+212
+00:10:44,160 --> 00:10:45,594
+We chop it up and look at the pieces.
+
+213
+00:10:45,760 --> 00:10:48,479
+Oh, come on. Why do you always
+gotta attack everything?
+
+214
+00:10:48,560 --> 00:10:49,755
+Why can't we just try talking to it?
+
+215
+00:10:50,280 --> 00:10:52,271
+Big surprise.
+"Podcast" here wants to talk.
+
+216
+00:10:55,080 --> 00:10:55,990
+What do you think, Leonard?
+
+217
+00:11:00,360 --> 00:11:02,715
+I think this is the greatest day
+of my entire life. [chuckles]
+
+218
+00:11:04,280 --> 00:11:06,351
+It's all right, buddy.
+One day, you'll meet a girl.
+
+219
+00:11:14,920 --> 00:11:16,115
+Hey, how was your lecture?
+
+220
+00:11:16,320 --> 00:11:18,197
+Oh. It was so good!
+
+221
+00:11:18,320 --> 00:11:19,390
+[stammers]
+
+222
+00:11:19,480 --> 00:11:20,800
+It started great,
+
+223
+00:11:20,880 --> 00:11:23,030
+and then the middle was great,
+
+224
+00:11:23,160 --> 00:11:25,117
+and the ending was like
+[imitates explosion] so great.
+
+225
+00:11:28,480 --> 00:11:31,154
+Leonard, if you went
+to House of Pies again, just say it.
+
+226
+00:11:31,240 --> 00:11:32,469
+[Leonard scoffs]
+
+227
+00:11:33,160 --> 00:11:35,834
+No, wait. If you think I'm lying,
+why do you think I'm eating pies?
+
+228
+00:11:35,920 --> 00:11:37,638
+Why don't you think
+I'm having an affair?
+
+229
+00:11:38,240 --> 00:11:40,754
+[stammers] Listen. It's fine.
+Just next time, bring me a slice.
+
+230
+00:11:42,880 --> 00:11:46,589
+Okay. Well, if you really wanna know,
+I'll tell you where I was.
+
+231
+00:11:46,680 --> 00:11:49,513
+I was at Wil's <i>D&D</i> game,
+but that's all I can say.
+
+232
+00:11:49,600 --> 00:11:51,989
+Oh, fun. Were there famous people there?
+
+233
+00:11:52,200 --> 00:11:54,635
+Ah! Sorry. I can't tell you that.
+
+234
+00:11:56,120 --> 00:12:01,752
+Okay. Well, yes,
+but I can't tell you who.
+
+235
+00:12:02,280 --> 00:12:03,918
+Well, no. I can tell you Shatner,
+
+236
+00:12:04,000 --> 00:12:06,037
+but that's only because
+you already knew that one.
+
+237
+00:12:06,360 --> 00:12:07,680
+Well, I'm glad you had fun.
+
+238
+00:12:07,760 --> 00:12:10,991
+Yeah. Oh, I wish I could
+tell you who else was there!
+
+239
+00:12:12,040 --> 00:12:13,633
+[chuckles] Can't. I promised.
+
+240
+00:12:14,040 --> 00:12:16,111
+You know, if it makes you feel better,
+I couldn't care less.
+
+241
+00:12:17,680 --> 00:12:20,911
+That's true. You don't care,
+so there's no harm in telling you.
+
+242
+00:12:21,000 --> 00:12:22,877
+Okay. You really don't have to.
+
+243
+00:12:22,960 --> 00:12:24,519
+All right, I'll tell you.
+
+244
+00:12:24,760 --> 00:12:26,159
+[Leonard stammering]
+
+245
+00:12:26,240 --> 00:12:30,791
+Kevin Smith was there
+and this really tall guy named Kareem.
+
+246
+00:12:31,600 --> 00:12:33,910
+Wait, wait. Kareem Abdul-Jabbar?
+
+247
+00:12:34,520 --> 00:12:36,716
+I don't know.
+It was Kareem something Jabbar.
+
+248
+00:12:39,720 --> 00:12:41,836
+- Well, how do you know him?
+- How do you not know him?
+
+249
+00:12:43,360 --> 00:12:45,192
+Well, I know him now
+'cause he was there.
+
+250
+00:12:45,280 --> 00:12:46,076
+[Penny] Wow!
+
+251
+00:12:46,760 --> 00:12:48,114
+That is so cool!
+
+252
+00:12:48,200 --> 00:12:49,679
+Yeah. Oh, and that...
+
+253
+00:12:49,760 --> 00:12:52,673
+The guy that played the werewolf
+on <i>True Blood,</i> he was there.
+
+254
+00:12:53,040 --> 00:12:54,599
+What? Joe Manganiello?
+
+255
+00:12:55,160 --> 00:12:57,151
+- Yeah.
+- From <i>Magic Mike?</i>
+
+256
+00:13:01,160 --> 00:13:01,991
+What's that?
+
+257
+00:13:03,200 --> 00:13:05,316
+Okay. Okay. Did he look...
+
+258
+00:13:06,560 --> 00:13:08,153
+like this?
+
+259
+00:13:09,080 --> 00:13:10,559
+He had his clothes on, but yeah.
+
+260
+00:13:12,120 --> 00:13:13,030
+Oh!
+
+261
+00:13:13,120 --> 00:13:15,509
+Can't believe you met Joe Manganiello!
+Was he nice?
+
+262
+00:13:15,600 --> 00:13:16,635
+Oh, he's so nice.
+
+263
+00:13:16,720 --> 00:13:20,918
+I rolled my dice underneath the couch,
+and he just lifted it up, one hand.
+
+264
+00:13:22,920 --> 00:13:24,240
+Oh, I bet he did.
+
+265
+00:13:28,760 --> 00:13:30,717
+Hi. Okay, can you guys keep a secret?
+
+266
+00:13:30,800 --> 00:13:32,837
+- [both] Yeah.
+- Good, 'cause I can't.
+
+267
+00:13:33,880 --> 00:13:37,157
+Leonard played <i>Dungeons & Dragons</i>
+with the hot guy from <i>Magic Mike.</i>
+
+268
+00:13:37,920 --> 00:13:39,479
+I never got to see that movie.
+
+269
+00:13:40,160 --> 00:13:40,991
+Seriously?
+
+270
+00:13:41,280 --> 00:13:44,079
+Yeah, Howie made us leave as soon
+as he realized it wasn't about magic.
+
+271
+00:13:46,440 --> 00:13:50,877
+Well, I have seen that movie one or
+seven times and, trust me, it is magic.
+
+272
+00:13:53,440 --> 00:13:55,317
+- Which guy?
+- That one.
+
+273
+00:13:56,320 --> 00:13:57,958
+Abracadabra.
+
+274
+00:14:00,480 --> 00:14:02,471
+Hey, you know what was fun?
+
+275
+00:14:02,760 --> 00:14:05,229
+That time we played <i>Dungeons & Dragons.</i>
+
+276
+00:14:05,920 --> 00:14:08,799
+That was fun. We should play that more.
+
+277
+00:14:12,120 --> 00:14:12,916
+Sorry, what now?
+
+278
+00:14:20,040 --> 00:14:21,235
+Hey. What are you guys doing here?
+
+279
+00:14:21,360 --> 00:14:23,636
+Oh, I think Sheldon
+might have left something.
+
+280
+00:14:23,720 --> 00:14:24,994
+You mean, besides his lunch?
+
+281
+00:14:25,080 --> 00:14:27,310
+[women laughing]
+
+282
+00:14:29,920 --> 00:14:31,399
+You are so funny, Wil.
+
+283
+00:14:31,800 --> 00:14:33,871
+We were just talking
+about how funny you are.
+
+284
+00:14:35,520 --> 00:14:36,635
+Yeah, Leonard told you, didn't he?
+
+285
+00:14:36,880 --> 00:14:37,711
+- [all] Yeah.
+- Mmm-hmm.
+
+286
+00:14:39,120 --> 00:14:39,996
+Manganiello?
+
+287
+00:14:40,080 --> 00:14:41,229
+- [both] Mmm-hmm.
+- Uh-huh.
+
+288
+00:14:41,960 --> 00:14:42,836
+Feel good about yourselves?
+
+289
+00:14:42,920 --> 00:14:43,796
+- Nope.
+- No.
+
+290
+00:14:43,880 --> 00:14:44,711
+[laughing] Yeah.
+
+291
+00:14:47,640 --> 00:14:49,313
+Oh, we're going with "no"? No.
+
+292
+00:14:53,120 --> 00:14:54,155
+Hey, guys.
+
+293
+00:14:55,240 --> 00:14:56,469
+What are you smiling about?
+
+294
+00:14:56,840 --> 00:14:58,478
+What? This is my regular face.
+
+295
+00:14:59,040 --> 00:15:03,318
+No. It's not.
+Your regular face is more like this.
+
+296
+00:15:06,400 --> 00:15:10,359
+No. No.
+It's more in the eyebrows, like this.
+
+297
+00:15:13,960 --> 00:15:14,916
+[scoffs]
+
+298
+00:15:15,000 --> 00:15:17,560
+Okay, make your jokes.
+I'm still in a great mood.
+
+299
+00:15:17,920 --> 00:15:19,240
+[cell phone ringing]
+
+300
+00:15:20,680 --> 00:15:21,590
+Hey.
+
+301
+00:15:23,720 --> 00:15:26,599
+Wait, what? Why?
+
+302
+00:15:28,800 --> 00:15:30,120
+Oh, come on! But... [sighs]
+
+303
+00:15:32,960 --> 00:15:33,950
+Okay, fine.
+
+304
+00:15:36,080 --> 00:15:38,117
+Ah, Raj was right.
+It is more in the eyebrows.
+
+305
+00:15:40,200 --> 00:15:41,395
+What was that all about?
+
+306
+00:15:41,480 --> 00:15:43,357
+Wil kicked me out of his <i>D&D</i> game.
+
+307
+00:15:44,800 --> 00:15:47,633
+- You were in Wil's <i>D&D</i> game?
+- With William Shatner?
+
+308
+00:15:47,720 --> 00:15:48,790
+And you didn't tell us?
+
+309
+00:15:48,960 --> 00:15:51,474
+I'm sorry! Wil made me promise not to.
+
+310
+00:15:51,640 --> 00:15:52,869
+I thought we were friends.
+
+311
+00:15:53,320 --> 00:15:55,197
+Oh, come on.
+You guys would do the same thing.
+
+312
+00:15:55,480 --> 00:15:56,515
+No, we wouldn't.
+
+313
+00:15:56,640 --> 00:15:58,790
+I told you when I was in spin class
+with Scarlett Johansson!
+
+314
+00:15:58,880 --> 00:16:00,757
+It didn't even turn out
+to be Scarlett Johansson!
+
+315
+00:16:00,840 --> 00:16:02,513
+Well, that's her fault, not mine!
+
+316
+00:16:04,040 --> 00:16:07,237
+It doesn't matter because Penny
+blabbed about it, and now I'm out.
+
+317
+00:16:10,440 --> 00:16:11,635
+So, there's an open seat.
+
+318
+00:16:13,880 --> 00:16:14,950
+- Wil!
+- Wil Wheaton!
+
+319
+00:16:15,040 --> 00:16:16,155
+- Wil? Open! Open!
+- Wil!
+
+320
+00:16:19,080 --> 00:16:21,879
+No. No. No. Hell no.
+
+321
+00:16:23,640 --> 00:16:25,790
+Look, we know Leonard is out.
+You need to fill a seat.
+
+322
+00:16:26,280 --> 00:16:27,554
+It should be one of us.
+
+323
+00:16:27,640 --> 00:16:29,119
+Or give me another chance.
+
+324
+00:16:29,200 --> 00:16:31,669
+I think me and Joe Manganiello
+were really hitting it off.
+
+325
+00:16:32,400 --> 00:16:33,754
+Joe Manganiello was there?
+
+326
+00:16:33,840 --> 00:16:35,069
+From <i>Magic Mike?</i>
+
+327
+00:16:36,760 --> 00:16:37,989
+You guys suck.
+
+328
+00:16:38,200 --> 00:16:40,510
+Agreed. You guys suck. Let's go, Wil.
+
+329
+00:16:41,040 --> 00:16:44,237
+No. All of you.
+
+330
+00:16:45,160 --> 00:16:48,039
+You're just trying to use me
+to get close to my famous friends.
+
+331
+00:16:48,680 --> 00:16:49,875
+Do you know how that makes me feel?
+
+332
+00:16:50,640 --> 00:16:51,675
+Flattered? [chuckles]
+
+333
+00:16:53,280 --> 00:16:54,076
+Used.
+
+334
+00:16:54,560 --> 00:16:55,436
+I was gonna guess that.
+
+335
+00:16:57,600 --> 00:16:59,591
+One of the worst things
+about being a celebrity
+
+336
+00:16:59,680 --> 00:17:02,559
+is you never know
+if people like you for you.
+
+337
+00:17:03,400 --> 00:17:05,232
+Well, thanks for letting me know.
+
+338
+00:17:06,560 --> 00:17:07,391
+[Howard sighs]
+
+339
+00:17:08,400 --> 00:17:10,471
+You're right.
+That was really crappy of us.
+
+340
+00:17:11,240 --> 00:17:14,073
+Yeah, I guess we just
+got caught up in the excitement.
+
+341
+00:17:14,440 --> 00:17:17,273
+We're sorry, Wil.
+We do like you for you.
+
+342
+00:17:17,640 --> 00:17:19,313
+Yeah. And if it makes
+you feel any better,
+
+343
+00:17:19,400 --> 00:17:21,038
+I don't even really
+consider you a celebrity.
+
+344
+00:17:21,440 --> 00:17:22,271
+[groans]
+
+345
+00:17:26,880 --> 00:17:28,791
+Should we go or do you wanna
+wait for the sprinklers?
+
+346
+00:17:35,600 --> 00:17:37,716
+Guys, I still feel
+a little bad about Wil.
+
+347
+00:17:37,880 --> 00:17:38,711
+Me, too.
+
+348
+00:17:39,240 --> 00:17:42,073
+Yeah. We should invite him
+to come play with us.
+
+349
+00:17:42,880 --> 00:17:45,190
+Ask him to bring some chips
+because we're all out.
+
+350
+00:17:46,240 --> 00:17:47,799
+Hey, Wil. This is Leonard.
+
+351
+00:17:48,120 --> 00:17:50,555
+Make it Bugles.
+No, no, no, no, no, pretzel sticks.
+
+352
+00:17:50,640 --> 00:17:51,710
+No! No, no, no, Bugles.
+
+353
+00:17:53,600 --> 00:17:56,399
+We're gonna play some <i>D&D</i>
+and thought you might wanna join us.
+
+354
+00:17:56,880 --> 00:17:59,076
+Thank you, Leonard,
+but actually, I can't do it tonight.
+
+355
+00:17:59,800 --> 00:18:03,191
+How about another time?
+Okay, great. Thanks. Bye.
+
+356
+00:18:04,840 --> 00:18:05,989
+Okay, where were we?
+
+357
+00:18:09,760 --> 00:18:13,390
+I was about to go
+all <i>Wrath of Khan</i> on the ogres.
+
+358
+00:18:14,520 --> 00:18:17,956
+Oh, man, that's it. Put another
+dollar in the <i>Star Trek</i> jar, Bill.
+
+359
+00:18:19,360 --> 00:18:20,191
+Worth it!
+
+360
+00:18:22,760 --> 00:18:24,671
+Speaking of putting dollars in things...
+
+361
+00:18:30,480 --> 00:18:31,709
+I loved you in <i>Magic Mike.</i>
+
+362
+00:18:32,240 --> 00:18:33,719
+- Thanks.
+- [both chuckle]
+
+363
+00:18:34,360 --> 00:18:35,191
+Switch places with me.
+
+364
+00:18:38,280 --> 00:18:41,033
+Are we playing musical chairs
+or <i>Dungeons & Dragons?</i>
+
+365
+00:18:41,120 --> 00:18:43,873
+Yeah, let's teach that ogre
+what my broadsword tastes like.
+
+366
+00:18:45,560 --> 00:18:46,595
+I like your moxie.
+
+367
+00:18:48,520 --> 00:18:50,636
+Aw. And I like your grandpa words.
+
+368
+00:18:57,360 --> 00:19:00,239
+My dad and I watched
+you win back-to-back championships.
+
+369
+00:19:00,680 --> 00:19:03,559
+And I watched you sniff Joe's hair
+when he wasn't looking.
+
+370
+00:19:08,360 --> 00:19:12,240
+Thanks again for inviting us.
+And don't worry. We won't tell the guys.
+
+371
+00:19:12,960 --> 00:19:14,678
+You know what?
+Why don't you tell the guys?
+
+372
+00:19:14,840 --> 00:19:17,832
+In fact, let's all take a picture
+and send it to them right now.
+
+373
+00:19:20,400 --> 00:19:21,913
+[cell phones vibrating]
+
+374
+00:19:23,920 --> 00:19:24,955
+That's weird.
+
+375
+00:19:31,480 --> 00:19:32,276
+We deserve that.
+
+376
+00:19:39,560 --> 00:19:41,551
+[theme music playing]
+
